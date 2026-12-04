@@ -1,104 +1,479 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T05:00:00Z",
+  "generatedAt": "2026-12-04T07:01:11.732969Z",
   "clusters": [
     {
-      "id": "e2e-pokemon",
-      "title": "E2E: ポケモンの公開情報テスト",
-      "summary": "ポケモン向けのRemote→Room→Home経路を確認する合成テストデータです。",
+      "id": "c161cdb46749c438d2b5765f",
+      "title": "『ぽこ あ ポケモン』エキスパンションパス第2弾＆無料アップデート12月9日配信",
+      "summary": "『ぽこ あ ポケモン』の有料追加DLC第2弾「どきどきデコレーション」の最新情報が公開され、「マホイップ（めちゃもり）」や「マホぽよ」の登場が発表されました。無料アップデートも12月9日に配信予定です。",
+      "topics": [
+        "ポケモン",
+        "任天堂ゲーム"
+      ],
+      "category": "news",
+      "importance": 85,
+      "event": null,
+      "product": null,
+      "sources": [
+        {
+          "id": "c161cdb46749c438d2b5765f",
+          "displayName": "Google News RSS",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOa3U3T0M4S1VaRHpJU0J1czhfbHRnbFd2RXJPZXA5SDB4SlBtbG5ldXRyQmRJWmkyNWtJTkhfNmJRdW5BRFZ3YW42bENDbXhJb3dHWTlfQ1duSjVEZ1dXei00UGxYWExQWUZmdmxpbUYyOHQ4X05BWkhCZFJfUEFNQXNpcFF4Zw?oc=5",
+          "publishedAt": "2026-12-03T01:11:51Z"
+        },
+        {
+          "id": "f640e089ce93e2fd1dcf5a93",
+          "displayName": "Google News RSS",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB6X0RhS3JfY19fWGlnNnRpc2Nfa1c3REZ1Zl9SYk14UlZUb2RvM1ctVkFZNlhOX3hLbkZtT1JacnBFYmNZRmx1UHZnU3prLW9vNTFVMmpHbUZ2bkt2X0hsNEFDVQ?oc=5",
+          "publishedAt": "2026-12-03T03:54:58Z"
+        },
+        {
+          "id": "1e2aae1b4324158e2dd65b82",
+          "displayName": "Google News RSS",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9jZW1HLXdoQzFZMlN1ZmRFN3RHd0RsajY3WU5ZYVQ1SWFCT0w2S3N5eWotaE4zNHpaYjVObXJhcHhCN1BKVy13REd6ZVU5TFpZdVNEclRyQU1ORGxiNlp6cHJBc0pwcnJmNVh0NDFoR0hZc2NneXpRNW9LTk9rY2c?oc=5",
+          "publishedAt": "2026-12-03T08:02:29Z"
+        }
+      ]
+    },
+    {
+      "id": "83facc1c1671d867cb0194fa",
+      "title": "ポケモン30周年記念MV「エバーグリーン」（Official髭男dism×山田尚子監督）公開",
+      "summary": "ポケモン30周年を記念してOfficial髭男dismと山田尚子監督が手がけたMV「エバーグリーン」が公開され、映像の最後には『ポケモン ウインド・ウェーブ』の御三家も登場しています。",
       "topics": [
         "ポケモン"
       ],
       "category": "news",
-      "importance": 1,
+      "importance": 80,
       "event": null,
       "product": null,
       "sources": [
         {
-          "id": "e2e-pokemon-source-1",
-          "displayName": "E2E synthetic source",
-          "url": "https://example.com/oshitopi/e2e-pokemon",
-          "publishedAt": "2026-12-04T00:00:00Z"
+          "id": "83facc1c1671d867cb0194fa",
+          "displayName": "Google News RSS",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBKakVGMzlwd3pnWGNfTUZyZlNrWmJuTFVlTW92VGJLTEZYamlzTWFxbHRCSTgwWjl5ZE12eVltZUZxRnI2NXR2ZnV0Z09EbTdDXzBXUk81V0lWRU11MTMwY2kxV19Oc29Qa3kwZVVIYk5IQzVMVTBMQkQ2Z2xRdVE?oc=5",
+          "publishedAt": "2026-12-01T12:21:16Z"
+        },
+        {
+          "id": "548db49984212d47a19e8513",
+          "displayName": "Google News RSS",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1heG5qM0lkd3FXRmxCV2FJZ0VJV2l6WW5DNGppLWdMb3JZR19vR0ItVG5yZlViSW5JVWhLcTFzcDVtbjdEbTRFNzZvZ3NGQjhqRU1EQ0pIWERUMjJnSGFLWDhiT2lhdWUwakQ1TmltZnQ1dmw4eHVTaW1CVjhUb1U?oc=5",
+          "publishedAt": "2026-11-30T14:27:27Z"
         }
       ]
     },
     {
-      "id": "e2e-pan-dorobou",
-      "title": "E2E: パンどろぼうの公開情報テスト",
-      "summary": "パンどろぼう向けのRemote→Room→Home経路を確認する合成テストデータです。",
+      "id": "c35a5a2cec0029537013a16d",
+      "title": "ポケモン30周年グッズ『Pokémon Timeless Adventure』登場",
+      "summary": "ポケモン30周年「つづく」をテーマに、ゲームフリーク描き下ろしの記念アートを使用したグッズ『Pokémon Timeless Adventure』が登場し、『ポケモン ウインド・ウェーブ』の御三家を含む歴代旅立ちのパートナーが集結しています。",
       "topics": [
-        "パンどろぼう"
+        "ポケモン"
       ],
       "category": "news",
-      "importance": 1,
+      "importance": 75,
       "event": null,
       "product": null,
       "sources": [
         {
-          "id": "e2e-pan-dorobou-source-1",
-          "displayName": "E2E synthetic source",
-          "url": "https://example.com/oshitopi/e2e-pan-dorobou",
-          "publishedAt": "2026-12-04T01:00:00Z"
+          "id": "c35a5a2cec0029537013a16d",
+          "displayName": "Google News RSS",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE01VHZHeTdNV1BWekx5ay1DaHdwUlUySDZOZVNibU5iNUZObE90NVNXQnh4UjRtNzR6dGxndFFMXzV0OUxvZUVkZ3RXNW53VVl1clpFV210WExUY3BDbG9uLWVsUFJmOFdrS1N3SHpOcnVSUnFieXhSaVdQQUZtanc?oc=5",
+          "publishedAt": "2026-11-30T12:02:16Z"
+        },
+        {
+          "id": "e2b86f1042c6d30205eeaac4",
+          "displayName": "Google News RSS",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5nYU5yUE0xSzl0cXduVXp1a2h0US1TQWluRVgwLXFEY1dCX2FSUGJaWmJKRVhyMjE1QUZ5Z2RNRXNRQ2JtNG9EMk1DaHZrQzNUSXhRYWRrZno1NElseUtQWU5qR3ZrcTM4eDVHbEtOUTZweHVjV1VsVnNYRjNmU3c?oc=5",
+          "publishedAt": "2026-12-02T08:15:02Z"
         }
       ]
     },
     {
-      "id": "e2e-pompompurin",
-      "title": "E2E: ポムポムプリンの公開情報テスト",
-      "summary": "ポムポムプリン向けのRemote→Room→Home経路を確認する合成テストデータです。",
+      "id": "a461a6734991744b2278fbce",
+      "title": "夜行性ポケモングッズ「POKÉMON NOCTURNE」がポケモンセンターに登場",
+      "summary": "夜行性のポケモンたちにフォーカスした新作グッズ「POKÉMON NOCTURNE」がポケモンセンターに登場し、ホーホーの置時計やナゾノクサの一輪挿し、ブラッキーのリングなどが展開されます。",
       "topics": [
-        "ポムポムプリン"
+        "ポケモン"
       ],
       "category": "news",
-      "importance": 1,
+      "importance": 70,
       "event": null,
       "product": null,
       "sources": [
         {
-          "id": "e2e-pompompurin-source-1",
-          "displayName": "E2E synthetic source",
-          "url": "https://example.com/oshitopi/e2e-pompompurin",
-          "publishedAt": "2026-12-04T02:00:00Z"
+          "id": "a461a6734991744b2278fbce",
+          "displayName": "Google News RSS",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB1N0RXaDgxdmdlYlktMmZCVHVrX1gyVmZLMmZyQk10ckluaElNTlhhTlk3VVByNVhmSnpxN0JvYl81NzAyakVZNjI5a3JteHdXcG9kQk5wdGwtd1ZWRzhkcGFOR0RxVmM?oc=5",
+          "publishedAt": "2026-12-04T05:04:39Z"
+        },
+        {
+          "id": "04dd661286a5197235d147ae",
+          "displayName": "Google News RSS",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0wT1RkS1U0cXVPWGVHTlpsVkhxZkdGbWJtOHNIUkxwTmF6Q0NKaUdyNEVpRXFBekR4bEFnbVpxMXAxSFpOQnlYX0p2TnEzS3Y3ZE1ESm41SGJQQU11emlneGtUOS1BU1Y4U195RTdfQ2FPdG12ZTdrQUo2Ty1KYkE?oc=5",
+          "publishedAt": "2026-12-04T06:20:02Z"
         }
       ]
     },
     {
-      "id": "e2e-kirby",
-      "title": "E2E: カービィの公開情報テスト",
-      "summary": "カービィ向けのRemote→Room→Home経路を確認する合成テストデータです。",
+      "id": "e7095290c6b02a8a10836399",
+      "title": "全国のナムコで『Pokémon Colorful Pop キャンペーン』12月18日開催",
+      "summary": "全国のナムコで12月18日から『Pokémon Colorful Pop キャンペーン』が開催され、キャプテンピカチュウや眠そうなメタモン、メガスターミーなどの新作プライズぬいぐるみが登場します。",
       "topics": [
-        "カービィ"
+        "ポケモン"
       ],
       "category": "news",
-      "importance": 1,
+      "importance": 65,
       "event": null,
       "product": null,
       "sources": [
         {
-          "id": "e2e-kirby-source-1",
-          "displayName": "E2E synthetic source",
-          "url": "https://example.com/oshitopi/e2e-kirby",
-          "publishedAt": "2026-12-04T03:00:00Z"
+          "id": "e7095290c6b02a8a10836399",
+          "displayName": "Google News RSS",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBXRUtFQXFTdE8wajZ6TzhUQndpZTMtVkx3eHUyQU5oTlRJWEVyUWlZRklwTU9qRGF1OExRN2ZxcmU1dWcxVzNOaFpubTBkN1dGS0lGWWYySGFPaTd1b1U5T3RVTWlkNlR3SEl6RV9rUDQ4WE44MHQ1NWlEUHEyX1E?oc=5",
+          "publishedAt": "2026-12-03T23:06:50Z"
+        },
+        {
+          "id": "a8e7d564c69364e203fbe8c3",
+          "displayName": "Google News RSS",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBaTHJZZnExbWRPV08xZ3FfSVJCYVgwaUY4ZkdZby1XaFhPUlJGQU9hMEk5S3F0dVVjWl8zbFd5VlJhZ1VnU3FNeTY1aXNYczAzd2p1WndCWHQxaUlvOUZleHdSNE9IUQ?oc=5",
+          "publishedAt": "2026-12-03T03:57:33Z"
+        },
+        {
+          "id": "59aa8ef6efdf58452269bd7b",
+          "displayName": "Google News RSS",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9DX01TSjJXa2w4RU9YajBTUG5fUnpKcUxlZGJsU21pU0RXelZNbVV5amU2UExBTXZ5RVNFZ3VxZTRYWHc2cFFuWDdpQ1VDZ2NEM2ZaWktfNmo2b0dYOUFRTdIBZkFVX3lxTE4xZjQxS2RlYmFuN0s3dWN3eHdBU2xObnB2QTJYV1kzWkxGb0l4WUhIVXFtTjUwY3k4dlotR3BmaGRSTks0QXNIUHd5Wm53ZnpReGtVVGh1eDZaMC1PemV4QmtzLUN5QQ?oc=5",
+          "publishedAt": "2026-12-03T07:39:19Z"
         }
       ]
     },
     {
-      "id": "e2e-nintendo-games",
-      "title": "E2E: 任天堂ゲームの公開情報テスト",
-      "summary": "任天堂ゲーム向けのRemote→Room→Home経路を確認する合成テストデータです。",
+      "id": "1ea7b71914a0ceb2b573682e",
+      "title": "『Pickmos / ピックモス』差別化アピールの新トレイラー公開",
+      "summary": "『ポケモン』や『パルワールド』との類似が指摘されたオープンワールドサバイバルゲーム『Pickmos / ピックモス』が、2種類の進化や3体同時バトル、FPS視点銃撃、巨大ボスなどを紹介する新映像を公開しました。",
       "topics": [
-        "任天堂ゲーム"
+        "ポケモン"
       ],
       "category": "news",
-      "importance": 1,
+      "importance": 60,
       "event": null,
       "product": null,
       "sources": [
         {
-          "id": "e2e-nintendo-games-source-1",
-          "displayName": "E2E synthetic source",
-          "url": "https://example.com/oshitopi/e2e-nintendo-games",
-          "publishedAt": "2026-12-04T04:00:00Z"
+          "id": "1ea7b71914a0ceb2b573682e",
+          "displayName": "Google News RSS",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE82RlA5ekJSa2V1RnItNGJiMDdEc1BBSGl3bjY1TjdxaUxoZEZub1l1b2VnQXNpZHJPXzAxNXVHQ21kRTk1X0xZZDloU2lIRVdXVjZsaVFIcll5MGpwZHo4OUpEeEhJa1had3U5eXJrbmkzcjRlcnJCSnBUQQ?oc=5",
+          "publishedAt": "2026-12-03T04:33:44Z"
+        },
+        {
+          "id": "f803b88a0faef5735d8c1ded",
+          "displayName": "Google News RSS",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1FNmlZRmRhTkl0b2FFUUxCbzJZbjEyaUNTNnVGQ2d1TThQTkc4VHY5ZGlCY2R0UXlES1pXdGpuOXoxUWNEYUU5VkxycW9IaWNXUVlhUVB5T0pNSFIxWVdhdDVNaWN0bVZfMk01dkdPaXU0dG1IM3o4ODJZUmxLWlk?oc=5",
+          "publishedAt": "2026-12-03T04:42:31Z"
+        },
+        {
+          "id": "f7ea5841c8d98807a83d8fd9",
+          "displayName": "Google News RSS",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1iSzFiV0c3dEs0dkI0TzlvdVk5NHo5UXRZeDNHZlBrYjFUbTJoLV82M21sdzFqREFLNmU1RnpTS0pYRVZ5czNhbmZTX2hPeTZtRG82cEoxbw?oc=5",
+          "publishedAt": "2026-12-02T15:43:00Z"
+        }
+      ]
+    },
+    {
+      "id": "9946d05dafd1f621e3974ab6",
+      "title": "「ポケパーク カントー」Yahoo!検索大賞 お出かけスポット1位に",
+      "summary": "ポケモン初の屋外常設施設「ポケパーク カントー」が、「Yahoo!検索大賞」のお出かけスポット部門で1位に選ばれました。",
+      "topics": [
+        "ポケモン"
+      ],
+      "category": "news",
+      "importance": 70,
+      "event": null,
+      "product": null,
+      "sources": [
+        {
+          "id": "9946d05dafd1f621e3974ab6",
+          "displayName": "Google News RSS",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBfbnNKbzFtNUlrTm15SGJjcGVubDNNRGJ4SkhnX1c4aFhOd0NBUXY4RGxZOGZYYzhqRXEwdFZ3ajdDcE9GYUpySG1ULU4yQzdCTXlLZEJ1Z0VPVEtRM05IMmZQNVNQdw?oc=5",
+          "publishedAt": "2026-12-03T13:20:00Z"
+        }
+      ]
+    },
+    {
+      "id": "3bc8bf815db8af35693a0425",
+      "title": "ポケモン新WEBサービス『ポケぺた』がリリース",
+      "summary": "スーツケースにステッカーを貼って思い出を記録するポケモンの新WEBサービス『ポケぺた』がリリースされました。",
+      "topics": [
+        "ポケモン"
+      ],
+      "category": "news",
+      "importance": 60,
+      "event": null,
+      "product": null,
+      "sources": [
+        {
+          "id": "3bc8bf815db8af35693a0425",
+          "displayName": "Google News RSS",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBMWmdhU0VETW9sT3NXX0d6VE9QazdCaGV3VE1ReXRCX2tXWnJQeWN3NG95NUdMUGtaVExsUTZSenZ6WUJXdGpxYUJITWNGZFVzTjQwV1R3TnZhYXN4WG9qVk5DLVUwV0xYZThwQUdNSGNHQ1FqQ2N1SDFVWkwxLTg?oc=5",
+          "publishedAt": "2026-11-30T20:01:20Z"
+        }
+      ]
+    },
+    {
+      "id": "bd647cd82c7e42275a45adb3",
+      "title": "グラニフで『ポケモン』グッズが12月8日発売",
+      "summary": "グラニフからカントー御三家の長袖Tシャツやモンスターボールのパーカーなど『ポケモン』グッズが12月8日に発売されます。",
+      "topics": [
+        "ポケモン"
+      ],
+      "category": "news",
+      "importance": 55,
+      "event": null,
+      "product": null,
+      "sources": [
+        {
+          "id": "bd647cd82c7e42275a45adb3",
+          "displayName": "Google News RSS",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1SQS1qN0pRRVBVUEwwOWZ1TE9sQkxRY0NFX0NnS2dhQm1RQTNYV3U0OURaaG1BeEdlQkp2czNFYWQtb2FoVE9GVENhTjJDUHZRVm5nMVJEWkFsVDJ0UVlUSkNlNnVYQU9QVk9JdFJHMjhlMUt6LXdkbERrc0pRc3M?oc=5",
+          "publishedAt": "2026-12-02T01:45:02Z"
+        }
+      ]
+    },
+    {
+      "id": "c21825c397ee05f73177850e",
+      "title": "『ポケモン GO』12月コミュニティ・デイ シールプレゼントキャンペーン開催",
+      "summary": "『ポケモン GO』にて、12月コミュニティ・デイにあわせたシールプレゼントキャンペーンの開催が告知されました。",
+      "topics": [
+        "ポケモン"
+      ],
+      "category": "news",
+      "importance": 55,
+      "event": null,
+      "product": null,
+      "sources": [
+        {
+          "id": "c21825c397ee05f73177850e",
+          "displayName": "Google News RSS",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5XMjJSZ1REeGw2VXFWbXZjSnRGd3EwQXllVjBQdHFSMDdHMnQ4MjQxREZ4RHdGeUxzRFRTdDV4N0NMNU1ZSFFBMDF1c0F6eG1wcEhENDVMTmI1bWJydHExLUlycndfS21FTnJfeEpvc1FURWRER1E?oc=5",
+          "publishedAt": "2026-12-03T08:10:15Z"
+        }
+      ]
+    },
+    {
+      "id": "ec14c8637f305dec68ee1cf0",
+      "title": "『ポケモンスリープ』Ver.3.10.0 アップデート内容公開",
+      "summary": "ポケモンスリープ公式サイトにて、Ver.3.10.0のアップデート内容が公開されました。",
+      "topics": [
+        "ポケモン"
+      ],
+      "category": "news",
+      "importance": 50,
+      "event": null,
+      "product": null,
+      "sources": [
+        {
+          "id": "ec14c8637f305dec68ee1cf0",
+          "displayName": "Google News RSS",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE85YktBOHZUanZIVnZVRFZWMlJiVHBoRTIzVUo2cnhLU1lBVzl0VmNuaTl5MHdQZFdBaFpycnU3VDBUTXRHaG9QcUU3YnVNMEZiNTVBc2YtUDI0SnZrOGxhNmxPNEVYbnlzNnQ3SDJOQzVqSUpmMzNocDhGSQ?oc=5",
+          "publishedAt": "2026-12-03T08:51:41Z"
+        }
+      ]
+    },
+    {
+      "id": "8824a179a5877af1bf0ec778",
+      "title": "「えらぶ！ ポケモン イルミネーション 1025」リポート",
+      "summary": "1025匹のポケモンが並び、お気に入りのポケモンと記念撮影ができるツリーも設置された「えらぶ！ ポケモン イルミネーション 1025」のリポート記事が公開されました。",
+      "topics": [
+        "ポケモン"
+      ],
+      "category": "news",
+      "importance": 50,
+      "event": null,
+      "product": null,
+      "sources": [
+        {
+          "id": "8824a179a5877af1bf0ec778",
+          "displayName": "Google News RSS",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5EWXlLOGZMa2Y5UzhNa1hFcE1JQkJTR0EwUTZnZk8zNFloanVzVGxLMDdWdjl3N3BpcC0wMjB4enBYMmxSQkZZa1NwdER2YlZFQjkyLS13?oc=5",
+          "publishedAt": "2026-12-04T05:30:35Z"
+        }
+      ]
+    },
+    {
+      "id": "ad785735469b8186dae61457",
+      "title": "『ポケモン』バトルシーンをライトアップするガシャポンフィギュア登場",
+      "summary": "『赤・緑』を彷彿とさせる「ゲンガー VS ニドリーナ」を含む全3種の、バトルシーンをライトアップできる『ポケモン』ガシャポンフィギュアが紹介されました。",
+      "topics": [
+        "ポケモン"
+      ],
+      "category": "news",
+      "importance": 50,
+      "event": null,
+      "product": null,
+      "sources": [
+        {
+          "id": "ad785735469b8186dae61457",
+          "displayName": "Google News RSS",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1DQ2VGMW9hdnRkb0RJWU9oakFfeGFXaHc0cFhEWjEzTHNlb3NnUW5kNWUwcG1HdUN5TlN5dEFvNjdERmN4TTNpOWZzeEZUR2NRM3JUMTlGVElhT1Zhb2pWek10R2ptVnNoN3c?oc=5",
+          "publishedAt": "2026-12-03T07:15:03Z"
+        }
+      ]
+    },
+    {
+      "id": "a3e7fc54d1682948ecb24548",
+      "title": "サイコロポケモンバトル「プラコロ」に進化セットが12月5日発売",
+      "summary": "サイコロポケモンバトル「プラコロ」に進化で戦略性がアップする進化セットが12月5日に発売されます。",
+      "topics": [
+        "ポケモン"
+      ],
+      "category": "news",
+      "importance": 50,
+      "event": null,
+      "product": null,
+      "sources": [
+        {
+          "id": "a3e7fc54d1682948ecb24548",
+          "displayName": "Google News RSS",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5xOTV2ZURnV0UwYVoxcnV0V3FycWJsNUEtRXlzLWhidGtTSm5zSllDVURqX2pSUkY2RGFpRmtOZEdPNEdBN3ZCTExRdk00TTBOV0YzYXl3?oc=5",
+          "publishedAt": "2026-12-02T05:10:42Z"
+        }
+      ]
+    },
+    {
+      "id": "ba6d9acfb6803188ce4130bf",
+      "title": "ポケモン系オープンワールドRPG続編「Cassette Beasts 2002」2027年3月4日発売決定",
+      "summary": "ポケモン系オープンワールドRPGの続編「Cassette Beasts 2002」の発売日が2027年3月4日に決定し、新トレーラーも公開されました。",
+      "topics": [
+        "ポケモン"
+      ],
+      "category": "news",
+      "importance": 50,
+      "event": null,
+      "product": null,
+      "sources": [
+        {
+          "id": "ba6d9acfb6803188ce4130bf",
+          "displayName": "Google News RSS",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1oaDBPUlVuYXUtQ090dkg0bTRDUnVLeFVjcEFJazd5Y3FabXUwMzhrM2N1XzdpcFF5Z2dEVjN3SXBoQVVhZFdtNkZ1QQ?oc=5",
+          "publishedAt": "2026-12-03T21:46:12Z"
+        }
+      ]
+    },
+    {
+      "id": "4b09132de5f8056f1eac3104",
+      "title": "ポケモン「セッティング中......。」謎の配信を開始",
+      "summary": "ポケモンが「セッティング中......。」という謎の配信を突然開始し、本編は12月2日23:00開始予定と報じられました。",
+      "topics": [
+        "ポケモン"
+      ],
+      "category": "news",
+      "importance": 45,
+      "event": null,
+      "product": null,
+      "sources": [
+        {
+          "id": "4b09132de5f8056f1eac3104",
+          "displayName": "Google News RSS",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9UWmdvaXRjMXZfeExhRTN1dHRNekxMZU5DVEVKMVd3STcwUmQwbVpvbVNLX3duZnlreEEzR3M5a0RXSDhzRVB3Z19tQVVoNmU0V1ZQRk4yTklMWENDZHVtNjZaOA?oc=5",
+          "publishedAt": "2026-12-02T05:01:46Z"
+        }
+      ]
+    },
+    {
+      "id": "d7776dc83da4963540cbc2fd",
+      "title": "「ポケモンと海洋プラスチックを考える アート・環境教育展 in PLA PLA」開催中",
+      "summary": "ポケモン・ウィズ・ユー財団が「ポケモンと海洋プラスチックを考える アート・環境教育展 in PLA PLA」の開催を案内しています。",
+      "topics": [
+        "ポケモン"
+      ],
+      "category": "news",
+      "importance": 45,
+      "event": null,
+      "product": null,
+      "sources": [
+        {
+          "id": "d7776dc83da4963540cbc2fd",
+          "displayName": "Google News RSS",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9HX0k5bjBabEZWTDZ0VmJtM3pZdnNqMDdGVXZPaE9vZlFpRnAtUHBPQ0Z6SWM3cURfODM1em9icHFuRUtrZExqSFNnbEMtMmZ5dy1ydjJrZno5Zw?oc=5",
+          "publishedAt": "2026-12-03T04:00:22Z"
+        }
+      ]
+    },
+    {
+      "id": "98a02032fa4a951a632b96e6",
+      "title": "Pokémon GO「イベントのゲームプレイ」案内",
+      "summary": "Pokémon GO公式サイトにて「イベントのゲームプレイ」に関するページが公開されました。",
+      "topics": [
+        "ポケモン"
+      ],
+      "category": "news",
+      "importance": 40,
+      "event": null,
+      "product": null,
+      "sources": [
+        {
+          "id": "98a02032fa4a951a632b96e6",
+          "displayName": "Google News RSS",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE03ajJoMjE2dmFWekN4X2xMOXZoU3RTS1VRVm80a0lweTRJR3Jua3k4MGQxeUpqeElUM3hWRU1DbzRtVlJnc0VZQXFYTXVQS3N1eWtENW5nOEQ4VGxJd3Vr?oc=5",
+          "publishedAt": "2026-12-03T03:55:50Z"
+        }
+      ]
+    },
+    {
+      "id": "b1af4e31b3666ba787eba9d3",
+      "title": "渋川市、ポケモンマンホール「ポケふた」について案内",
+      "summary": "渋川市の公式サイトにてポケモンマンホール「ポケふた」についての案内ページが公開されています。",
+      "topics": [
+        "ポケモン"
+      ],
+      "category": "news",
+      "importance": 35,
+      "event": null,
+      "product": null,
+      "sources": [
+        {
+          "id": "b1af4e31b3666ba787eba9d3",
+          "displayName": "Google News RSS",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1PRXB2Tl9Za3lKYzZjN29kQ3V4eTdBemx2LXJINHBRSUh1X0FzRUs1ZlpkclNtSWhqQlFnbDBiVkVxWmFraThYRV9xaXE1RWhFUWRDSXNIVXRKN1R2WnBGenc4NW56YWdLT2ZqRWNseUVzbVBv?oc=5",
+          "publishedAt": "2026-11-30T08:00:00Z"
+        }
+      ]
+    },
+    {
+      "id": "e6fcb49cc027ecfd16bc4c44",
+      "title": "『ポケモンチャンピオンズ』準伝説ポケモンの入手方法一覧",
+      "summary": "GameWithにて『ポケモンチャンピオンズ』における準伝説ポケモンの入手方法一覧記事が公開されました。",
+      "topics": [
+        "ポケモン"
+      ],
+      "category": "news",
+      "importance": 30,
+      "event": null,
+      "product": null,
+      "sources": [
+        {
+          "id": "e6fcb49cc027ecfd16bc4c44",
+          "displayName": "Google News RSS",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5QRGdqRklIVVFtUmhMZndlcDhyWnJFNE13cVNidS1YSWVuMHd4Q1lUeHJiYWNISGMwM1BRMWZONkVkaXYyNnNpU2NLWjdjRlQ1eVA4endGNA?oc=5",
+          "publishedAt": "2026-12-04T01:22:08Z"
+        }
+      ]
+    },
+    {
+      "id": "974a12e31942e2bfba42e78e",
+      "title": "『ポケモンチャンピオンズ』レジドラゴの育成論と対策",
+      "summary": "GameWithにて『ポケモンチャンピオンズ』におけるレジドラゴの育成論と対策記事が公開されました。",
+      "topics": [
+        "ポケモン"
+      ],
+      "category": "news",
+      "importance": 30,
+      "event": null,
+      "product": null,
+      "sources": [
+        {
+          "id": "974a12e31942e2bfba42e78e",
+          "displayName": "Google News RSS",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE03V0VVaDBfa1gtMTlvS1VuTFR3WkpFUWl3R0lGR0lYSE5mbF9ZNFF4RVl1VHFXZ3loOXlKcW5XeUFSLUZIQlNzOFN4NDlGOGdJcGpzUER6aw?oc=5",
+          "publishedAt": "2026-12-04T04:37:09Z"
         }
       ]
     }
