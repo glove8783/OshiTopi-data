@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-04T05:00:00Z",
+  "clusters": [
+    {
+      "id": "e2e-pokemon",
+      "title": "E2E: ポケモンの公開情報テスト",
+      "summary": "ポケモン向けのRemote→Room→Home経路を確認する合成テストデータです。",
+      "topics": [
+        "ポケモン"
+      ],
+      "category": "news",
+      "importance": 1,
+      "event": null,
+      "product": null,
+      "sources": [
+        {
+          "id": "e2e-pokemon-source-1",
+          "displayName": "E2E synthetic source",
+          "url": "https://example.com/oshitopi/e2e-pokemon",
+          "publishedAt": "2026-12-04T00:00:00Z"
+        }
+      ]
+    },
+    {
+      "id": "e2e-pan-dorobou",
+      "title": "E2E: パンどろぼうの公開情報テスト",
+      "summary": "パンどろぼう向けのRemote→Room→Home経路を確認する合成テストデータです。",
+      "topics": [
+        "パンどろぼう"
+      ],
+      "category": "news",
+      "importance": 1,
+      "event": null,
+      "product": null,
+      "sources": [
+        {
+          "id": "e2e-pan-dorobou-source-1",
+          "displayName": "E2E synthetic source",
+          "url": "https://example.com/oshitopi/e2e-pan-dorobou",
+          "publishedAt": "2026-12-04T01:00:00Z"
+        }
+      ]
+    },
+    {
+      "id": "e2e-pompompurin",
+      "title": "E2E: ポムポムプリンの公開情報テスト",
+      "summary": "ポムポムプリン向けのRemote→Room→Home経路を確認する合成テストデータです。",
+      "topics": [
+        "ポムポムプリン"
+      ],
+      "category": "news",
+      "importance": 1,
+      "event": null,
+      "product": null,
+      "sources": [
+        {
+          "id": "e2e-pompompurin-source-1",
+          "displayName": "E2E synthetic source",
+          "url": "https://example.com/oshitopi/e2e-pompompurin",
+          "publishedAt": "2026-12-04T02:00:00Z"
+        }
+      ]
+    },
+    {
+      "id": "e2e-kirby",
+      "title": "E2E: カービィの公開情報テスト",
+      "summary": "カービィ向けのRemote→Room→Home経路を確認する合成テストデータです。",
+      "topics": [
+        "カービィ"
+      ],
+      "category": "news",
+      "importance": 1,
+      "event": null,
+      "product": null,
+      "sources": [
+        {
+          "id": "e2e-kirby-source-1",
+          "displayName": "E2E synthetic source",
+          "url": "https://example.com/oshitopi/e2e-kirby",
+          "publishedAt": "2026-12-04T03:00:00Z"
+        }
+      ]
+    },
+    {
+      "id": "e2e-nintendo-games",
+      "title": "E2E: 任天堂ゲームの公開情報テスト",
+      "summary": "任天堂ゲーム向けのRemote→Room→Home経路を確認する合成テストデータです。",
+      "topics": [
+        "任天堂ゲーム"
+      ],
+      "category": "news",
+      "importance": 1,
+      "event": null,
+      "product": null,
+      "sources": [
+        {
+          "id": "e2e-nintendo-games-source-1",
+          "displayName": "E2E synthetic source",
+          "url": "https://example.com/oshitopi/e2e-nintendo-games",
+          "publishedAt": "2026-12-04T04:00:00Z"
+        }
+      ]
+    }
+  ]
+}
