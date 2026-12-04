@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T08:25:53.646718Z",
+  "generatedAt": "2026-12-04T08:59:30.343094Z",
   "clusters": [
     {
       "id": "9ce521847278ede785e7983f",
-      "title": "『星のカービィ ワールドビヨンド』および「Joy-Con 2 星のカービィ エディション」が2027年3月4日発売",
-      "summary": "『星のカービィ ワールドビヨンド』とカービィデザインの「Joy-Con 2 星のカービィ エディション」（価格10,980円）が2027年3月4日に同時発売されます。",
+      "title": "『星のカービィ ワールドビヨンド』および「Joy-Con 2 星のカービィ エディション」が2027年3月4日に発売",
+      "summary": "『星のカービィ ワールドビヨンド』とカービィデザインの「Joy-Con 2 星のカービィ エディション」（価格10,980円）が、2027年3月4日に同日発売されることが報じられました。",
       "topics": [
         "カービィ",
         "任天堂ゲーム"
       ],
       "category": "news",
-      "importance": 90,
+      "importance": 95,
       "event": null,
       "product": null,
       "sources": [
@@ -31,13 +31,13 @@
     },
     {
       "id": "9c5cd7f98a601f9fdbc5d9f5",
-      "title": "Nintendo Switch 2『モンスターハンターワイルズ』発売",
-      "summary": "Nintendo Switch 2向けに『モンスターハンターワイルズ』（対象年齢15歳以上）が発売されました。",
+      "title": "Nintendo Switch 2版『モンスターハンターワイルズ』が発売",
+      "summary": "任天堂は、Nintendo Switch 2向けソフト『モンスターハンターワイルズ』（対象年齢15歳以上）の発売を案内しました。",
       "topics": [
         "任天堂ゲーム"
       ],
       "category": "news",
-      "importance": 85,
+      "importance": 90,
       "event": null,
       "product": null,
       "sources": [
@@ -51,14 +51,14 @@
     },
     {
       "id": "d5a812133a0b43f6745c1840",
-      "title": "『ぽこ あ ポケモン エキスパンションパス』第2弾最新情報と無料アップデート予定",
-      "summary": "『ぽこ あ ポケモン エキスパンションパス』第2弾の最新情報が公開され、『ぽこ あ ポケモン』の無料アップデートが12月9日に配信予定と案内されました。",
+      "title": "『ぽこ あ ポケモン エキスパンションパス』第2弾の最新情報と無料アップデート予定が公開",
+      "summary": "任天堂は、『ぽこ あ ポケモン エキスパンションパス』第2弾の最新情報を公開するとともに、無料アップデートを12月9日に配信予定であることを発表しました。",
       "topics": [
         "ポケモン",
         "任天堂ゲーム"
       ],
       "category": "news",
-      "importance": 80,
+      "importance": 85,
       "event": null,
       "product": null,
       "sources": [
@@ -71,112 +71,14 @@
       ]
     },
     {
-      "id": "85813a4736a12e63dd3454da",
-      "title": "ポムポムプリン×カフェ・ド・クリエ初コラボ",
-      "summary": "ポムポムプリンとカフェ・ド・クリエの初コラボとして、限定メニューや4,980円の福袋（アイテム詰め合わせバッグ）、グッズキャンペーンが12月2日に発売・展開されました。",
-      "topics": [
-        "ポムポムプリン"
-      ],
-      "category": "news",
-      "importance": 75,
-      "event": null,
-      "product": null,
-      "sources": [
-        {
-          "id": "85813a4736a12e63dd3454da",
-          "displayName": "Google News RSS",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9hN3N2aFlidDBGSUJLdV8zd3Z2bWtoa1hMRXpRVVNPVzNYZkRBcFBjRU14R0xHR0M5UkxJcl9GcTVZSDR0S190YmpiM1FRQzdGUEp4MFctNmktQU5YLWpOM0ZHRXFxbGd3SXRFRUlrUmlIZzZWNUJqSlJna3M0Ync?oc=5",
-          "publishedAt": "2026-12-02T06:15:00Z"
-        },
-        {
-          "id": "11e49fa4531be87f7e49e769",
-          "displayName": "Google News RSS",
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE05MWR5a2YyYXJ6Q0xseVplbk4xWDlVU0ctVi1VRjlaS0RuTWRveEwwWGlFb0RCQjlPMHFaZXFRUWhxOGZLSVBONjlSb1pPYUoxdUR6ckFPWQ?oc=5",
-          "publishedAt": "2026-12-01T22:10:00Z"
-        }
-      ]
-    },
-    {
-      "id": "b1026195bda76b99c9c85918",
-      "title": "NICE WEATHER×サンリオキャラクターズ コラボアイテム12月11日発売",
-      "summary": "シナモロール、ポチャッコ、ポムポムプリンがNICE WEATHERのキャップやウェアを着用したコラボレーションコレクション全9種が12月11日に発売されます。",
-      "topics": [
-        "ポムポムプリン"
-      ],
-      "category": "news",
-      "importance": 70,
-      "event": null,
-      "product": null,
-      "sources": [
-        {
-          "id": "b1026195bda76b99c9c85918",
-          "displayName": "Google News RSS",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9OX2QzYkljZndrZFd6WjA3OWxvTFpFdFJkZlVjelpMTl9hVGRKbkh3VzVFRmF6SzhQTlBLOWhxRGd6OThQNFZLa29HMkl1OFJBdmQzRi1FRUMybzQxc1RrSGNxSWZ4dWdjSmVNWkdOb042UjE4SEE?oc=5",
-          "publishedAt": "2026-12-04T04:54:15Z"
-        },
-        {
-          "id": "c5f711e639a397a9a1b123bf",
-          "displayName": "Google News RSS",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE42VGlQWGNVRlczOEdmR0lTUm1POVlfdVhvdjF5a0J5cTdYUHZZMFNMYWI0WElaaHhHVkgtZmM2S0RQOVJ0TGs1aUVyUnBiMXdpYjRrbFpLX0NkTG1sdWdR?oc=5",
-          "publishedAt": "2026-12-04T01:14:11Z"
-        }
-      ]
-    },
-    {
-      "id": "7b4d977ae74a26947f7c485a",
-      "title": "「星のカービィ めじるしアクセサリー3 フロッキーver.」12月第2週発売",
-      "summary": "カービィやバンダナワドルディ、エフィリンなど全5種をラインナップしたフロッキー仕様の「星のカービィ めじるしアクセサリー3 フロッキーver.」が12月第2週に発売されます。",
-      "topics": [
-        "カービィ"
-      ],
-      "category": "news",
-      "importance": 65,
-      "event": null,
-      "product": null,
-      "sources": [
-        {
-          "id": "7b4d977ae74a26947f7c485a",
-          "displayName": "Google News RSS",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBaVHczSUg0MUhTWThmcnhab003OUhQYUVETDRqaTNCdENDU0N3RC1McjJOdlZoNzV5bzlRU2NkM0ExUXoyenNZRUdjZkdpbEU?oc=5",
-          "publishedAt": "2026-12-01T04:01:46Z"
-        },
-        {
-          "id": "d383d6b0b3e5517df4c3a818",
-          "displayName": "Google News RSS",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAtQ3RqbjFEbVloc1h5Tko3X0pmdHI2ZVQydHFVdnhtSXpKMnY2TkdIVmF0MnJ0R1U4ODJwZVBmM1AzTFBzVkloUnNkdVNkVWFwS3VQelFiVGlEaW5CLV84VDlkQUpnVURqdUE?oc=5",
-          "publishedAt": "2026-12-01T02:40:02Z"
-        }
-      ]
-    },
-    {
-      "id": "2828ed8c24ccf65e7dda515c",
-      "title": "『Pokémon Sleep』にガーディ・ウインディのヒスイのすがたが登場",
-      "summary": "『Pokémon Sleep』にガーディおよびウインディのヒスイのすがたが登場することがポケモン公式から案内されました。",
-      "topics": [
-        "ポケモン"
-      ],
-      "category": "news",
-      "importance": 65,
-      "event": null,
-      "product": null,
-      "sources": [
-        {
-          "id": "2828ed8c24ccf65e7dda515c",
-          "displayName": "ポケモン公式",
-          "url": "https://www.pokemonsleep.net/news/343537393738363838353333363932343138/?rss=261204",
-          "publishedAt": "2026-12-04T05:00:00Z"
-        }
-      ]
-    },
-    {
       "id": "fa60b223d294d240eb914f0d",
-      "title": "ポケモン30周年の「Special Thanksページ」公開",
-      "summary": "ポケモン30周年を記念した「Special Thanksページ」がポケモン公式にて公開されました。",
+      "title": "ポケモン30周年「Special Thanksページ」公開",
+      "summary": "ポケモン公式より、ポケモン30周年を記念した「Special Thanksページ」が公開されました。",
       "topics": [
         "ポケモン"
       ],
       "category": "news",
-      "importance": 65,
+      "importance": 80,
       "event": null,
       "product": null,
       "sources": [
@@ -191,12 +93,12 @@
     {
       "id": "d6c134bc500d529b97865275",
       "title": "テレビアニメ「ポケットモンスター」新情報を公開",
-      "summary": "テレビアニメ「ポケットモンスター」の新情報がポケモン公式で公開されました。",
+      "summary": "ポケモン公式より、テレビアニメ「ポケットモンスター」に関する新情報が公開されました。",
       "topics": [
         "ポケモン"
       ],
       "category": "news",
-      "importance": 60,
+      "importance": 75,
       "event": null,
       "product": null,
       "sources": [
@@ -209,14 +111,60 @@
       ]
     },
     {
-      "id": "0ad852425f4c4a0f4ae9817e",
-      "title": "Angel Heart×ポムポムプリン30周年記念コラボウォッチ発売",
-      "summary": "腕時計ブランド「Angel Heart」よりポムポムプリン30周年を記念したコラボレーションウォッチが12月4日に予約開始、1月15日に発売されます。",
+      "id": "2828ed8c24ccf65e7dda515c",
+      "title": "『Pokémon Sleep』にガーディ・ウインディのヒスイのすがたが登場",
+      "summary": "『Pokémon Sleep』にガーディとウインディのヒスイのすがたが登場することが発表されました。",
+      "topics": [
+        "ポケモン"
+      ],
+      "category": "news",
+      "importance": 75,
+      "event": null,
+      "product": null,
+      "sources": [
+        {
+          "id": "2828ed8c24ccf65e7dda515c",
+          "displayName": "ポケモン公式",
+          "url": "https://www.pokemonsleep.net/news/343537393738363838353333363932343138/?rss=261204",
+          "publishedAt": "2026-12-04T05:00:00Z"
+        }
+      ]
+    },
+    {
+      "id": "85813a4736a12e63dd3454da",
+      "title": "ポムポムプリン×カフェ・ド・クリエ初コラボ、福袋や限定メニューを展開",
+      "summary": "カフェ・ド・クリエとポムポムプリンの初コラボレーションとして、12月2日に4,980円の福袋（アイテム詰め合わせバッグ）や限定メニューなどが発売されました。",
       "topics": [
         "ポムポムプリン"
       ],
       "category": "news",
-      "importance": 60,
+      "importance": 75,
+      "event": null,
+      "product": null,
+      "sources": [
+        {
+          "id": "11e49fa4531be87f7e49e769",
+          "displayName": "Google News RSS",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE05MWR5a2YyYXJ6Q0xseVplbk4xWDlVU0ctVi1VRjlaS0RuTWRveEwwWGlFb0RCQjlPMHFaZXFRUWhxOGZLSVBONjlSb1pPYUoxdUR6ckFPWQ?oc=5",
+          "publishedAt": "2026-12-01T22:10:00Z"
+        },
+        {
+          "id": "85813a4736a12e63dd3454da",
+          "displayName": "Google News RSS",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9hN3N2aFlidDBGSUJLdV8zd3Z2bWtoa1hMRXpRVVNPVzNYZkRBcFBjRU14R0xHR0M5UkxJcl9GcTVZSDR0S190YmpiM1FRQzdGUEp4MFctNmktQU5YLWpOM0ZHRXFxbGd3SXRFRUlrUmlIZzZWNUJqSlJna3M0Ync?oc=5",
+          "publishedAt": "2026-12-02T06:15:00Z"
+        }
+      ]
+    },
+    {
+      "id": "0ad852425f4c4a0f4ae9817e",
+      "title": "「Angel Heart」とポムポムプリン30周年記念コラボウォッチが予約開始",
+      "summary": "腕時計ブランド「Angel Heart」より、ポムポムプリンの30周年を記念したコラボレーションウォッチが12月4日に予約開始となり、1月15日に発売されます。",
+      "topics": [
+        "ポムポムプリン"
+      ],
+      "category": "news",
+      "importance": 70,
       "event": null,
       "product": null,
       "sources": [
@@ -229,14 +177,40 @@
       ]
     },
     {
+      "id": "b1026195bda76b99c9c85918",
+      "title": "NICE WEATHER×サンリオキャラクターズ コラボコレクションが12月11日発売",
+      "summary": "シナモロール、ポチャッコ、ポムポムプリンがNICE WEATHERのキャップやウェアを着用したコラボレーションアイテム全9種が12月11日に発売されます。",
+      "topics": [
+        "ポムポムプリン"
+      ],
+      "category": "news",
+      "importance": 70,
+      "event": null,
+      "product": null,
+      "sources": [
+        {
+          "id": "c5f711e639a397a9a1b123bf",
+          "displayName": "Google News RSS",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE42VGlQWGNVRlczOEdmR0lTUm1POVlfdVhvdjF5a0J5cTdYUHZZMFNMYWI0WElaaHhHVkgtZmM2S0RQOVJ0TGs1aUVyUnBiMXdpYjRrbFpLX0NkTG1sdWdR?oc=5",
+          "publishedAt": "2026-12-04T01:14:11Z"
+        },
+        {
+          "id": "b1026195bda76b99c9c85918",
+          "displayName": "Google News RSS",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9OX2QzYkljZndrZFd6WjA3OWxvTFpFdFJkZlVjelpMTl9hVGRKbkh3VzVFRmF6SzhQTlBLOWhxRGd6OThQNFZLa29HMkl1OFJBdmQzRi1FRUMybzQxc1RrSGNxSWZ4dWdjSmVNWkdOb042UjE4SEE?oc=5",
+          "publishedAt": "2026-12-04T04:54:15Z"
+        }
+      ]
+    },
+    {
       "id": "13531c684b5b387b06d17a8c",
-      "title": "クリスマスプレゼントにおすすめのSwitch 2 / Switchソフト【2026年版】",
-      "summary": "任天堂が2026年版としてクリスマスプレゼントにおすすめのNintendo Switch 2およびNintendo Switchソフトを紹介しています。",
+      "title": "クリスマスプレゼントにおすすめのNintendo Switch 2 / Switchソフト【2026年版】",
+      "summary": "任天堂は、クリスマスプレゼントにおすすめのNintendo Switch 2およびNintendo Switchソフトを紹介する2026年版トピックスを公開しました。",
       "topics": [
         "任天堂ゲーム"
       ],
       "category": "news",
-      "importance": 55,
+      "importance": 65,
       "event": null,
       "product": null,
       "sources": [
@@ -249,34 +223,14 @@
       ]
     },
     {
-      "id": "100050bcc74cb435ac9d571c",
-      "title": "クリスマスや子ども向けプレゼントにおすすめの「マイマリオ」グッズ紹介",
-      "summary": "任天堂がクリスマスプレゼントや子ども向けプレゼントにおすすめの「マイマリオ」グッズを紹介しています。",
-      "topics": [
-        "任天堂ゲーム"
-      ],
-      "category": "news",
-      "importance": 55,
-      "event": null,
-      "product": null,
-      "sources": [
-        {
-          "id": "100050bcc74cb435ac9d571c",
-          "displayName": "任天堂",
-          "url": "https://www.nintendo.com/jp/topics/article/06e0adde-4d46-498d-b155-ff5b0f97a869",
-          "publishedAt": "2026-12-04T01:05:40Z"
-        }
-      ]
-    },
-    {
       "id": "bb635948b95f5a719d0bba4d",
       "title": "ニンテンドーeショップ新作ソフト情報 12/4（金）号",
-      "summary": "任天堂が12月4日号のニンテンドーeショップ新作ソフト情報を公開しました。",
+      "summary": "任天堂は、12月4日（金）号としてニンテンドーeショップの新作ソフト情報を公開しました。",
       "topics": [
         "任天堂ゲーム"
       ],
       "category": "news",
-      "importance": 55,
+      "importance": 65,
       "event": null,
       "product": null,
       "sources": [
@@ -289,14 +243,34 @@
       ]
     },
     {
-      "id": "4deb15363730669f7a18d37d",
-      "title": "『Pictonico!』新機能追加とゲームパック第3弾配信開始",
-      "summary": "『Pictonico!』に新機能が追加され、ゲームパック第3弾の配信も開始されました。",
+      "id": "100050bcc74cb435ac9d571c",
+      "title": "プレゼントにおすすめの「マイマリオ」グッズ紹介記事が公開",
+      "summary": "任天堂は、クリスマスプレゼントや子ども向けのプレゼントとしておすすめの「マイマリオ」グッズを紹介する記事を公開しました。",
       "topics": [
         "任天堂ゲーム"
       ],
       "category": "news",
-      "importance": 55,
+      "importance": 60,
+      "event": null,
+      "product": null,
+      "sources": [
+        {
+          "id": "100050bcc74cb435ac9d571c",
+          "displayName": "任天堂",
+          "url": "https://www.nintendo.com/jp/topics/article/06e0adde-4d46-498d-b155-ff5b0f97a869",
+          "publishedAt": "2026-12-04T01:05:40Z"
+        }
+      ]
+    },
+    {
+      "id": "4deb15363730669f7a18d37d",
+      "title": "『Pictonico!』に新機能追加、ゲームパック第3弾も配信開始",
+      "summary": "任天堂は、『Pictonico!』への新機能追加およびゲームパック第3弾の配信開始を案内しました。",
+      "topics": [
+        "任天堂ゲーム"
+      ],
+      "category": "news",
+      "importance": 60,
       "event": null,
       "product": null,
       "sources": [
@@ -310,13 +284,13 @@
     },
     {
       "id": "1dbe89e84bffb3fe129256f2",
-      "title": "カービィのドーナツモチーフ景品が12月11日より再登場",
-      "summary": "カービィのドーナツモチーフ景品として新作キッチンタイマーやぬいぐるみなどが12月11日より登場します。",
+      "title": "カービィのドーナツモチーフ景品が12月11日より再登場、新作アイテムも",
+      "summary": "カービィのドーナツモチーフ景品が12月11日より再登場し、新作のキッチンタイマーやぬいぐるみなども展開されます。",
       "topics": [
         "カービィ"
       ],
       "category": "news",
-      "importance": 50,
+      "importance": 65,
       "event": null,
       "product": null,
       "sources": [
@@ -329,14 +303,60 @@
       ]
     },
     {
+      "id": "7b4d977ae74a26947f7c485a",
+      "title": "「星のカービィ めじるしアクセサリー3 フロッキーver.」が12月第2週発売",
+      "summary": "ふわふわなフロッキー仕様の「星のカービィ めじるしアクセサリー3 フロッキーver.」が12月第2週に発売されます。カービィ、バンダナワドルディ、エフィリンなど全5種がラインナップされています。",
+      "topics": [
+        "カービィ"
+      ],
+      "category": "news",
+      "importance": 65,
+      "event": null,
+      "product": null,
+      "sources": [
+        {
+          "id": "d383d6b0b3e5517df4c3a818",
+          "displayName": "Google News RSS",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAtQ3RqbjFEbVloc1h5Tko3X0pmdHI2ZVQydHFVdnhtSXpKMnY2TkdIVmF0MnJ0R1U4ODJwZVBmM1AzTFBzVkloUnNkdVNkVWFwS3VQelFiVGlEaW5CLV84VDlkQUpnVURqdUE?oc=5",
+          "publishedAt": "2026-12-01T02:40:02Z"
+        },
+        {
+          "id": "7b4d977ae74a26947f7c485a",
+          "displayName": "Google News RSS",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBaVHczSUg0MUhTWThmcnhab003OUhQYUVETDRqaTNCdENDU0N3RC1McjJOdlZoNzV5bzlRU2NkM0ExUXoyenNZRUdjZkdpbEU?oc=5",
+          "publishedAt": "2026-12-01T04:01:46Z"
+        }
+      ]
+    },
+    {
+      "id": "4f7bca3613bc8b9f9c3b1005",
+      "title": "「星のカービィ ぬいぐるみスマホチャーム」2026年12月発売",
+      "summary": "2WAYで使用できるぬいぐるみチャーム「星のカービィ ぬいぐるみスマホチャーム」が2026年12月に発売されます。",
+      "topics": [
+        "カービィ"
+      ],
+      "category": "news",
+      "importance": 55,
+      "event": null,
+      "product": null,
+      "sources": [
+        {
+          "id": "4f7bca3613bc8b9f9c3b1005",
+          "displayName": "Google News RSS",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBjclVycDVFRHZTTXFtcGtPTDNSSEdCNGNia25WUDQ2a2EzaFRsbGt5SENCVXBDamFaWkJIMHNySEtPZWxXMlhib3hzTWJCdUEteFNz?oc=5",
+          "publishedAt": "2026-12-01T06:45:39Z"
+        }
+      ]
+    },
+    {
       "id": "b21155b33325593e4dae21d4",
       "title": "鹿島槍スキー場で「ポケモンスノーアドベンチャー」がオープン",
-      "summary": "鹿島槍スキー場にて「ポケモンスノーアドベンチャー」がオープンしたことがポケモン公式で紹介されました。",
+      "summary": "鹿島槍スキー場にて「ポケモンスノーアドベンチャー」がオープンしました。",
       "topics": [
         "ポケモン"
       ],
       "category": "news",
-      "importance": 50,
+      "importance": 60,
       "event": null,
       "product": null,
       "sources": [
@@ -350,13 +370,13 @@
     },
     {
       "id": "c7e0ea7ba13f9e62d75839f5",
-      "title": "ポケモンのパスで16スキー場が滑り放題「NSDキッズプログラム」開催中",
+      "title": "「NSDキッズプログラム」開催中、ポケモンのパスで16スキー場が滑り放題",
       "summary": "ポケモンのパスで16スキー場が滑り放題となる「NSDキッズプログラム」が開催中です。",
       "topics": [
         "ポケモン"
       ],
       "category": "news",
-      "importance": 50,
+      "importance": 60,
       "event": null,
       "product": null,
       "sources": [
@@ -371,12 +391,12 @@
     {
       "id": "d19edcfc3ee87a1d7e613568",
       "title": "「プラコロ スタートセット カイリュー 11」が登場",
-      "summary": "「プラコロ スタートセット カイリュー 11」の登場がポケモン公式で案内されました。",
+      "summary": "ポケモン公式より、「プラコロ スタートセット カイリュー 11」の登場が案内されました。",
       "topics": [
         "ポケモン"
       ],
       "category": "news",
-      "importance": 50,
+      "importance": 55,
       "event": null,
       "product": null,
       "sources": [
@@ -391,12 +411,12 @@
     {
       "id": "6deaf5341b20f05802e86cff",
       "title": "サンリオ「ふわふわフロッキーマスコット」全5種が再登場",
-      "summary": "ポムポムプリン、シナモロール、クロミなどサンリオの「ふわふわフロッキーマスコット」全5種が再販されます。",
+      "summary": "ポムポムプリン、シナモロール、クロミなどを含むサンリオの「ふわふわフロッキーマスコット」全5種が再販されることが報じられました。",
       "topics": [
         "ポムポムプリン"
       ],
       "category": "news",
-      "importance": 50,
+      "importance": 55,
       "event": null,
       "product": null,
       "sources": [
@@ -409,34 +429,14 @@
       ]
     },
     {
-      "id": "4f7bca3613bc8b9f9c3b1005",
-      "title": "「星のカービィ ぬいぐるみスマホチャーム」2026年12月発売",
-      "summary": "2WAYで使えるぬいぐるみチャーム「星のカービィ ぬいぐるみスマホチャーム」が2026年12月に発売されます。",
-      "topics": [
-        "カービィ"
-      ],
-      "category": "news",
-      "importance": 50,
-      "event": null,
-      "product": null,
-      "sources": [
-        {
-          "id": "4f7bca3613bc8b9f9c3b1005",
-          "displayName": "Google News RSS",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBjclVycDVFRHZTTXFtcGtPTDNSSEdCNGNia25WUDQ2a2EzaFRsbGt5SENCVXBDamFaWkJIMHNySEtPZWxXMlhib3hzTWJCdUEteFNz?oc=5",
-          "publishedAt": "2026-12-01T06:45:39Z"
-        }
-      ]
-    },
-    {
       "id": "6d959bf5f3db324c2b2492b0",
       "title": "パンどろぼう公式サイト",
-      "summary": "パンどろぼう公式ポータルによる「パンどろぼう公式サイト」の案内ページです。",
+      "summary": "パンどろぼう公式ポータルにて「パンどろぼう公式サイト」が掲載されています。",
       "topics": [
         "パンどろぼう"
       ],
       "category": "news",
-      "importance": 20,
+      "importance": 30,
       "event": null,
       "product": null,
       "sources": [
@@ -451,12 +451,12 @@
     {
       "id": "9821ddea5e2d0f31690052b9",
       "title": "パンどろぼうひろば",
-      "summary": "パンどろぼう公式ポータルに掲載された「パンどろぼうひろば」の情報ページです。",
+      "summary": "パンどろぼう公式ポータルにて「パンどろぼうひろば」の情報が掲載されています。",
       "topics": [
         "パンどろぼう"
       ],
       "category": "news",
-      "importance": 20,
+      "importance": 30,
       "event": null,
       "product": null,
       "sources": [
@@ -471,12 +471,12 @@
     {
       "id": "160cb14f2ae3483ae8f44e4e",
       "title": "パンどろぼう いとしのパンくらぶ",
-      "summary": "パンどろぼう公式ポータルに掲載された「パンどろぼう いとしのパンくらぶ」の情報ページです。",
+      "summary": "パンどろぼう公式ポータルにて「パンどろぼう いとしのパンくらぶ」の情報が掲載されています。",
       "topics": [
         "パンどろぼう"
       ],
       "category": "news",
-      "importance": 20,
+      "importance": 30,
       "event": null,
       "product": null,
       "sources": [
@@ -491,12 +491,12 @@
     {
       "id": "19338192f4273d9f02ee4d1d",
       "title": "パンどろぼう 公式オンラインショップ",
-      "summary": "パンどろぼう公式ポータルに掲載された「パンどろぼう 公式オンラインショップ」の案内ページです。",
+      "summary": "パンどろぼう公式ポータルにて「パンどろぼう 公式オンラインショップ」の情報が掲載されています。",
       "topics": [
         "パンどろぼう"
       ],
       "category": "news",
-      "importance": 20,
+      "importance": 30,
       "event": null,
       "product": null,
       "sources": [
@@ -511,12 +511,12 @@
     {
       "id": "23287226eaee2a071ec75283",
       "title": "アニメ『パンどろぼう』",
-      "summary": "パンどろぼう公式ポータルに掲載された「アニメ『パンどろぼう』」の情報ページです。",
+      "summary": "パンどろぼう公式ポータルにて「アニメ『パンどろぼう』」の情報が掲載されています。",
       "topics": [
         "パンどろぼう"
       ],
       "category": "news",
-      "importance": 20,
+      "importance": 35,
       "event": null,
       "product": null,
       "sources": [
@@ -531,12 +531,12 @@
     {
       "id": "e8226719b3f7a1dcfc84ae9e",
       "title": "パンどろぼうフェスティバル",
-      "summary": "パンどろぼう公式ポータルに掲載された「パンどろぼうフェスティバル」の情報ページです。",
+      "summary": "パンどろぼう公式ポータルにて「パンどろぼうフェスティバル」の情報が掲載されています。",
       "topics": [
         "パンどろぼう"
       ],
       "category": "news",
-      "importance": 20,
+      "importance": 35,
       "event": null,
       "product": null,
       "sources": [
