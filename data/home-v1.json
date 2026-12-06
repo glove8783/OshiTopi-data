@@ -1,17 +1,50 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T00:52:40.405401Z",
+  "generatedAt": "2026-12-06T01:07:16.747813Z",
   "clusters": [
     {
-      "id": "cluster-d5a812133a0b43f6745c1840",
-      "title": "『ぽこ あ ポケモン エキスパンションパス』第2弾情報と無料アップデートを発表",
-      "summary": "『ぽこ あ ポケモン エキスパンションパス』第2弾の最新情報が公開され、『ぽこ あ ポケモン』の無料アップデートが12月9日に配信予定であることが案内された。",
+      "id": "5e5a25c17a96436d25ab4e41",
+      "title": "『星のカービィ ワールドビヨンド』とカービィデザインのJoy-Con 2が2027年3月4日に発売決定",
+      "summary": "任天堂はNintendo Switch 2ソフト『星のカービィ ワールドビヨンド』および「Joy-Con 2 (L)/(R) 星のカービィ エディション」を2027年3月4日に発売することを発表し、2ndトレーラーを公開しました。",
+      "topics": [
+        "カービィ",
+        "任天堂ゲーム"
+      ],
+      "category": "news",
+      "importance": 9,
+      "event": null,
+      "product": null,
+      "sources": [
+        {
+          "id": "5e5a25c17a96436d25ab4e41",
+          "displayName": "任天堂",
+          "url": "https://www.nintendo.com/jp/topics/article/3ec8a6a9-24c5-400d-b280-27c3a92770d6",
+          "publishedAt": "2026-12-02T01:02:15Z"
+        },
+        {
+          "id": "035c84996b85c28a729e2627",
+          "displayName": "任天堂",
+          "url": "https://www.nintendo.com/jp/hardware/switch2/accessories/index.html",
+          "publishedAt": "2026-12-01T14:01:50Z"
+        },
+        {
+          "id": "8da1111ede99881eb313f3f1",
+          "displayName": "任天堂",
+          "url": "https://www.nintendo.com/jp/games/switch2/aamqa/index.html",
+          "publishedAt": "2026-12-01T14:00:51Z"
+        }
+      ]
+    },
+    {
+      "id": "d5a812133a0b43f6745c1840",
+      "title": "『ぽこ あ ポケモン エキスパンションパス』第2弾の最新情報を公開、無料アップデートも12月9日配信予定",
+      "summary": "『ぽこ あ ポケモン エキスパンションパス』第2弾の最新情報が公開され、『ぽこ あ ポケモン』の無料アップデートが12月9日に配信予定であることが案内されました。",
       "topics": [
         "ポケモン",
         "任天堂ゲーム"
       ],
       "category": "news",
-      "importance": 85,
+      "importance": 8,
       "event": null,
       "product": null,
       "sources": [
@@ -24,14 +57,14 @@
       ]
     },
     {
-      "id": "cluster-9c5cd7f98a601f9fdbc5d9f5",
-      "title": "Nintendo Switch 2版『モンスターハンターワイルズ』発売",
-      "summary": "Nintendo Switch 2向けソフト『モンスターハンターワイルズ』（対象年齢15歳以上）が12月4日に発売された。",
+      "id": "9c5cd7f98a601f9fdbc5d9f5",
+      "title": "Nintendo Switch 2用『モンスターハンターワイルズ』が本日発売",
+      "summary": "Nintendo Switch 2向けソフト『モンスターハンターワイルズ』（対象年齢15歳以上）が本日発売されました。",
       "topics": [
         "任天堂ゲーム"
       ],
       "category": "news",
-      "importance": 85,
+      "importance": 8,
       "event": null,
       "product": null,
       "sources": [
@@ -44,233 +77,54 @@
       ]
     },
     {
-      "id": "cluster-8bf796f7017ff6f327c409ad",
-      "title": "カービィ役・大本眞基子さんのSNSにキーカード反対派が嫌がらせ",
-      "summary": "カービィ役を務める声優・大本眞基子さんのSNSに対し、キーカード反対派による嫌がらせが行われており、声優への迷惑行為を批判し擁護する声も多数上がっている。",
-      "topics": [
-        "カービィ"
-      ],
-      "category": "news",
-      "importance": 80,
-      "event": null,
-      "product": null,
-      "sources": [
-        {
-          "id": "8bf796f7017ff6f327c409ad",
-          "displayName": "Google News RSS",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPR0tFVFptY0VyV3cxcnMzdEtJWFRFTFBGTEsxM09relJVNFRteDMxZ19ka0tnOXBObjQ5TE93QjdBaEVuSUU0bVZpUjJHbm9XMTJzVldWWUI0VS0zc0RXcUVaeHNVX0ZSNkd3UkhPcXg0S0F1MlJwZTN2OHhZaFVTNjlhZnF0OF9PNHlBZGh3?oc=5",
-          "publishedAt": "2026-12-04T09:45:02Z"
-        },
-        {
-          "id": "c7f6471d3f7d547ab746259c",
-          "displayName": "Google News RSS",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFByS1h3TG1pc1FaX2JGeDFoUmp2ME5RQVQ4UzR5ZEhZQzRTRVpWbFZFZ2dwVHlJRjkyR0twdHh0Nkt3bWwyTnZWR2pHdFozbC1DdlJ5bDdQRTZwcERxNjRTb19IMjRVRVdhR2tHNEZMRnp2QXk4Zkl2STdhQksxM00?oc=5",
-          "publishedAt": "2026-12-04T09:45:02Z"
-        },
-        {
-          "id": "92c05447b9a3b7e6f07024b1",
-          "displayName": "Google News RSS",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8wcldBQUFWU3dpSE1LU2VNMXIxSzNTanFwVzgyNjh3bXNDQy1mejhzTGxRWTdub2s3cFZvU1hrQ1FDSklfRW1oV3hnd3B1M09FUmpuWlhKU0Y3bmx6Vk9ISExjSnhOQ0NZTXNxend0WmkwUmhva1BNMnln?oc=5",
-          "publishedAt": "2026-12-04T09:45:02Z"
-        },
-        {
-          "id": "c3b9c6a64ccaf6fe078bb89c",
-          "displayName": "Google News RSS",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBMdjVEVEpfRGoxcU5pbnFFWFRya3dMMjFsQ1RXX1NCVEdzczZPZHZVeGhRWG5xb0JjX0Q4UHNXQVQwN0ZuU0NaaWRLaFdRaVdac25yTGg2d1NtanJNal8yOVNyWHZVZXdjZkE?oc=5",
-          "publishedAt": "2026-12-04T09:45:02Z"
-        }
-      ]
-    },
-    {
-      "id": "cluster-53bec4dc339636a461ddef74",
-      "title": "カービィ新作のキーカード採用とゲームカード価格高騰に関する報道",
-      "summary": "ゲームカードの価格が1年で7倍に高騰していることを背景に、カービィ新作におけるキーカード採用について報じられた。",
-      "topics": [
-        "カービィ",
-        "任天堂ゲーム"
-      ],
-      "category": "news",
-      "importance": 75,
-      "event": null,
-      "product": null,
-      "sources": [
-        {
-          "id": "53bec4dc339636a461ddef74",
-          "displayName": "Google News RSS",
-          "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE8tMlhISmxUVDFoLUNYbjBRM1VmX0hRS3hYaVY1VDRubG1VT3hkczRZYjZNWExrOWFsOFF5SmxBTDB6SWlT?oc=5",
-          "publishedAt": "2026-12-04T23:06:13Z"
-        }
-      ]
-    },
-    {
-      "id": "cluster-d6c134bc500d529b97865275",
-      "title": "テレビアニメ「ポケットモンスター」の新情報を公開",
-      "summary": "テレビアニメ「ポケットモンスター」に関する最新情報が公開された。",
-      "topics": [
-        "ポケモン"
-      ],
-      "category": "news",
-      "importance": 70,
-      "event": null,
-      "product": null,
-      "sources": [
-        {
-          "id": "d6c134bc500d529b97865275",
-          "displayName": "ポケモン公式",
-          "url": "https://www.pokemon.co.jp/info/2026/12/261204_a01.html?rss=261204",
-          "publishedAt": "2026-12-04T05:00:00Z"
-        }
-      ]
-    },
-    {
-      "id": "cluster-b5cc73f30715bc12dfd457d3",
-      "title": "ポケモン30周年記念モンコレ「つづくピカチュウ」が登場",
-      "summary": "ポケモン30周年を記念したモンコレの新商品「つづくピカチュウ」が登場する。",
-      "topics": [
-        "ポケモン"
-      ],
-      "category": "news",
-      "importance": 65,
-      "event": null,
-      "product": null,
-      "sources": [
-        {
-          "id": "b5cc73f30715bc12dfd457d3",
-          "displayName": "ポケモン公式",
-          "url": "https://www.takaratomy.co.jp/products/pokemon/moncolle_ex/lineup/pokemon_30th/tsuzuku_pikachu/?rss=261204",
-          "publishedAt": "2026-12-04T05:00:00Z"
-        }
-      ]
-    },
-    {
-      "id": "cluster-5d533883513206ce6d031186",
-      "title": "ポケモン30周年記念「モンコレ進化セット」「モンコレ伝説セット」登場",
-      "summary": "ポケモン30周年を記念した「モンコレ進化セット」および「モンコレ伝説セット」が登場する。",
-      "topics": [
-        "ポケモン"
-      ],
-      "category": "news",
-      "importance": 65,
-      "event": null,
-      "product": null,
-      "sources": [
-        {
-          "id": "5d533883513206ce6d031186",
-          "displayName": "ポケモン公式",
-          "url": "https://www.takaratomy.co.jp/products/pokemon/moncolle_ex/lineup/pokemon_30th/?rss=261204",
-          "publishedAt": "2026-12-04T05:00:00Z"
-        }
-      ]
-    },
-    {
-      "id": "cluster-fdf1a643071535a41c6a3b3c",
-      "title": "サンスター文具からポケモン30周年記念ステーショナリーが登場",
-      "summary": "サンスター文具より、ポケモン30周年を記念したステーショナリーシリーズが登場する。",
-      "topics": [
-        "ポケモン"
-      ],
-      "category": "news",
-      "importance": 60,
-      "event": null,
-      "product": null,
-      "sources": [
-        {
-          "id": "fdf1a643071535a41c6a3b3c",
-          "displayName": "ポケモン公式",
-          "url": "https://www.sun-star-st.jp/items/260918015624/?rss=261204",
-          "publishedAt": "2026-12-04T05:00:00Z"
-        }
-      ]
-    },
-    {
-      "id": "cluster-2828ed8c24ccf65e7dda515c",
-      "title": "『Pokémon Sleep』にガーディ・ウインディ（ヒスイのすがた）が登場",
-      "summary": "『Pokémon Sleep』に、ガーディおよびウインディのヒスイのすがたが新たに登場する。",
-      "topics": [
-        "ポケモン"
-      ],
-      "category": "news",
-      "importance": 65,
-      "event": null,
-      "product": null,
-      "sources": [
-        {
-          "id": "2828ed8c24ccf65e7dda515c",
-          "displayName": "ポケモン公式",
-          "url": "https://www.pokemonsleep.net/news/343537393738363838353333363932343138/?rss=261204",
-          "publishedAt": "2026-12-04T05:00:00Z"
-        }
-      ]
-    },
-    {
-      "id": "cluster-e4376cae38ecdcd6131f60b8",
-      "title": "夜行性ポケモンのグッズ「POKÉMON NOCTURNE」がポケモンセンターに登場",
-      "summary": "夜行性のポケモンたちにフォーカスしたグッズシリーズ「POKÉMON NOCTURNE」が、ポケモンセンターに登場する。",
-      "topics": [
-        "ポケモン"
-      ],
-      "category": "news",
-      "importance": 60,
-      "event": null,
-      "product": null,
-      "sources": [
-        {
-          "id": "e4376cae38ecdcd6131f60b8",
-          "displayName": "ポケモン公式",
-          "url": "https://www.pokemon.co.jp/goods/2026/12/261204_go01.html?rss=261204",
-          "publishedAt": "2026-12-04T05:00:00Z"
-        }
-      ]
-    },
-    {
-      "id": "cluster-13531c684b5b387b06d17a8c",
-      "title": "クリスマスプレゼント向けSwitch 2 / Switchソフト特集（2026年版）",
-      "summary": "任天堂が2026年のクリスマスプレゼントにおすすめのNintendo Switch 2およびNintendo Switchソフトを紹介している。",
+      "id": "917590891927732539e11dc9",
+      "title": "『ゼノブレイド3 Nintendo Switch 2 Edition』が本日発売",
+      "summary": "『ゼノブレイド3 Nintendo Switch 2 Edition』（対象年齢15歳以上）のパッケージ版、ダウンロード版、アップグレードパスが本日発売されました。",
       "topics": [
         "任天堂ゲーム"
       ],
       "category": "news",
-      "importance": 60,
+      "importance": 7,
       "event": null,
       "product": null,
       "sources": [
         {
-          "id": "13531c684b5b387b06d17a8c",
+          "id": "917590891927732539e11dc9",
           "displayName": "任天堂",
-          "url": "https://www.nintendo.com/jp/topics/article/a712f84a-8623-4393-8a73-831d6695a9c4",
-          "publishedAt": "2026-12-04T01:06:35Z"
+          "url": "https://www.nintendo.com/jp/topics/article/fa513793-1c0d-4c29-8a16-ce416de3c1d2",
+          "publishedAt": "2026-12-03T01:27:41Z"
         }
       ]
     },
     {
-      "id": "cluster-100050bcc74cb435ac9d571c",
-      "title": "プレゼントにおすすめの「マイマリオ」グッズを紹介",
-      "summary": "クリスマスプレゼントや子どもへの贈り物におすすめの「マイマリオ」のグッズが任天堂トピックスで紹介されている。",
+      "id": "e4cb679e6676eda87a97edfa",
+      "title": "『ドラゴンクエストモンスターズ４　枯れ木の国のビアンカ・フローラ』が本日発売",
+      "summary": "Nintendo Switch 2およびNintendo Switch向けに『ドラゴンクエストモンスターズ４　枯れ木の国のビアンカ・フローラ』が本日発売されました。",
       "topics": [
         "任天堂ゲーム"
       ],
       "category": "news",
-      "importance": 55,
+      "importance": 7,
       "event": null,
       "product": null,
       "sources": [
         {
-          "id": "100050bcc74cb435ac9d571c",
+          "id": "e4cb679e6676eda87a97edfa",
           "displayName": "任天堂",
-          "url": "https://www.nintendo.com/jp/topics/article/06e0adde-4d46-498d-b155-ff5b0f97a869",
-          "publishedAt": "2026-12-04T01:05:40Z"
+          "url": "https://www.nintendo.com/jp/topics/article/15bc11cb-dfbf-47d0-8bb0-e704f3504682",
+          "publishedAt": "2026-12-03T01:03:38Z"
         }
       ]
     },
     {
-      "id": "cluster-bb635948b95f5a719d0bba4d",
-      "title": "ニンテンドーeショップ新作ソフト情報 12月4日号",
-      "summary": "任天堂が12月4日付けのニンテンドーeショップ新作ソフト情報を公開した。",
+      "id": "bb635948b95f5a719d0bba4d",
+      "title": "ニンテンドーeショップ新作ソフト情報 12/4（金）号が公開",
+      "summary": "任天堂トピックスにて「ニンテンドーeショップ新作ソフト情報 12/4（金）号」が公開されました。",
       "topics": [
         "任天堂ゲーム"
       ],
       "category": "news",
-      "importance": 55,
+      "importance": 5,
       "event": null,
       "product": null,
       "sources": [
@@ -283,14 +137,54 @@
       ]
     },
     {
-      "id": "cluster-4deb15363730669f7a18d37d",
-      "title": "『Pictonico!』に新機能追加、ゲームパック第3弾も配信開始",
-      "summary": "『Pictonico!』にペットに関する新機能が追加され、ゲームパック第3弾の配信も開始された。",
+      "id": "13531c684b5b387b06d17a8c",
+      "title": "クリスマスプレゼントにおすすめのNintendo Switch 2 / Nintendo Switchソフト特集",
+      "summary": "2026年版のクリスマスプレゼントにおすすめのNintendo Switch 2およびNintendo Switchソフトが紹介されました。",
       "topics": [
         "任天堂ゲーム"
       ],
       "category": "news",
-      "importance": 55,
+      "importance": 5,
+      "event": null,
+      "product": null,
+      "sources": [
+        {
+          "id": "13531c684b5b387b06d17a8c",
+          "displayName": "任天堂",
+          "url": "https://www.nintendo.com/jp/topics/article/a712f84a-8623-4393-8a73-831d6695a9c4",
+          "publishedAt": "2026-12-04T01:06:35Z"
+        }
+      ]
+    },
+    {
+      "id": "100050bcc74cb435ac9d571c",
+      "title": "クリスマスや子どもへのプレゼントにおすすめの「マイマリオ」グッズ紹介",
+      "summary": "クリスマスプレゼントや子どもへのプレゼントにおすすめの「マイマリオ」のグッズが紹介されました。",
+      "topics": [
+        "任天堂ゲーム"
+      ],
+      "category": "news",
+      "importance": 4,
+      "event": null,
+      "product": null,
+      "sources": [
+        {
+          "id": "100050bcc74cb435ac9d571c",
+          "displayName": "任天堂",
+          "url": "https://www.nintendo.com/jp/topics/article/06e0adde-4d46-498d-b155-ff5b0f97a869",
+          "publishedAt": "2026-12-04T01:05:40Z"
+        }
+      ]
+    },
+    {
+      "id": "4deb15363730669f7a18d37d",
+      "title": "『Pictonico!』に新機能が追加、ゲームパック第3弾も配信開始",
+      "summary": "『Pictonico!』にペットに関する新機能が追加され、ゲームパック第3弾の配信も開始されました。",
+      "topics": [
+        "任天堂ゲーム"
+      ],
+      "category": "news",
+      "importance": 5,
       "event": null,
       "product": null,
       "sources": [
@@ -303,214 +197,382 @@
       ]
     },
     {
-      "id": "cluster-8d261505a9af5bf2b7756c63",
-      "title": "しまむらで「パンどろぼう」コラボアイテムが12月8日発売",
-      "summary": "しまむらにて、ダイカットクッションやひざ掛けサイズブランケット、冬の寝具など全5アイテムの「パンどろぼう」コラボ新作が12月8日より385円から販売される。",
+      "id": "4f30e15e895c294f113e50cb",
+      "title": "Nintendo Switch 2・Nintendo Switchの新CM公開",
+      "summary": "家族や友達と楽しむ冬をテーマにしたNintendo Switch 2およびNintendo Switchの新CMと関連ニュースが公開されました。",
       "topics": [
-        "パンどろぼう"
+        "任天堂ゲーム"
       ],
       "category": "news",
-      "importance": 65,
+      "importance": 5,
       "event": null,
       "product": null,
       "sources": [
         {
-          "id": "8d261505a9af5bf2b7756c63",
-          "displayName": "Google News RSS",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1sdktiVWp5WTkzdW9NUHpJXzVyVEdnWmtiT25ISjI2MUViOHNnYktWTXdJT1piaVcxSUY4c0tSQ2w1aWlvOHoyb1VrYXoycDMyRFg0cWR2WXNqUTd6VmhmWmtPM2x2UnNZUmc?oc=5",
-          "publishedAt": "2026-12-04T02:20:03Z"
-        },
-        {
-          "id": "5e72b3de528e8b9aaeee354a",
-          "displayName": "Google News RSS",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9uUEFvWUtiZUt4TlZnNTJLYWR0bUszb2U0QkVuOWxNWnIwcW9Ta2djNWdmbjZpRElCQnlZc3dCRjFJOG5tUTY3dTEzd0NZUnFWM0UyZHB3SnNCT0NRVmVaSTFnR1B4azRZRHViOUZFOWd2TUFUc0tPYTdMWW9CMFU?oc=5",
-          "publishedAt": "2026-12-04T08:15:00Z"
+          "id": "4f30e15e895c294f113e50cb",
+          "displayName": "任天堂",
+          "url": "https://www.nintendo.com/jp/topics/article/1ac5b2e5-d11e-48b2-b35d-463eaf741917",
+          "publishedAt": "2026-11-27T01:17:43Z"
         }
       ]
     },
     {
-      "id": "cluster-cc16659b5c4e57613d35d163",
-      "title": "ファミリーマートで『パンどろぼう』コラボパン2種が登場",
-      "summary": "『パンどろぼう』とファミリーマートのコラボレーションによるパン2種が登場する。",
+      "id": "3f8f79617668f4b5382c62e1",
+      "title": "「Nintendo Switch Sports ゲーム運動会 シニアボウリングトーナメント2026」ページ更新",
+      "summary": "11月22日に行われた「Nintendo Switch Sports ゲーム運動会 シニアボウリングトーナメント2026」決勝戦の様子が掲載されました。",
       "topics": [
-        "パンどろぼう"
+        "任天堂ゲーム"
       ],
       "category": "news",
-      "importance": 60,
+      "importance": 3,
       "event": null,
       "product": null,
       "sources": [
         {
-          "id": "cc16659b5c4e57613d35d163",
-          "displayName": "Google News RSS",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9BNzE5V0Nsc1FiRUtrdVhxVFJ5c29CTldqZ1lka0Jsbi13TUJpOWtWSHRyVFhxbUl6U19hWnhBSEZnQ0llaDhQZ0tHQ3lWZHpGelMxbktrUkhsNW9ITUtZSEVJTU00bkk?oc=5",
-          "publishedAt": "2026-12-04T11:16:00Z"
+          "id": "3f8f79617668f4b5382c62e1",
+          "displayName": "任天堂",
+          "url": "https://www.nintendo.com/jp/switch/as8sa/senior-bowling-2026/index.html",
+          "publishedAt": "2026-11-27T06:51:07Z"
         }
       ]
     },
     {
-      "id": "cluster-a795a6208536b496528ffc12",
-      "title": "「パンどろぼうMOOK まずい顔ぬいぐるみポーチ付き」12月16日発売",
-      "summary": "「まずい顔ぬいぐるみポーチ」が付属する『パンどろぼうMOOK』が12月16日に発売される。",
+      "id": "7fff4524a1f2e9a383f6e6ba",
+      "title": "任天堂のデザイン系採用イベントの申し込み受付開始",
+      "summary": "「デザイン系 社員懇談会＆ポートフォリオ相談会 アートワーク制作」と「デザイン系 Q&Aセミナー ソフトウェア制作」の申し込み受付が開始されました。",
       "topics": [
-        "パンどろぼう"
+        "任天堂ゲーム"
       ],
       "category": "news",
-      "importance": 55,
+      "importance": 3,
       "event": null,
       "product": null,
       "sources": [
         {
-          "id": "a795a6208536b496528ffc12",
-          "displayName": "Google News RSS",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB6RTJyVk1tYTNlVkpxaWc1S3NvQUxvU2JHME9BRnRsRWJLVmNpbGRkZmw4a25TSThrTXlYcmpEOGlYenF2MGk0Z1d2MFFXVVljQXlwa1Z2M2RaWmNlZmdIems0bU1ZRUJsbXpjb3J4MmxpZw?oc=5",
-          "publishedAt": "2026-12-05T13:31:57Z"
+          "id": "7fff4524a1f2e9a383f6e6ba",
+          "displayName": "任天堂",
+          "url": "https://www.nintendo.co.jp/jobs/recruit/event/index.html",
+          "publishedAt": "2026-12-01T05:24:57Z"
         }
       ]
     },
     {
-      "id": "cluster-56c7b85578d181e6814644a7",
-      "title": "横浜赤レンガ倉庫で「パンどろぼう展」12月12日〜1月11日開催",
-      "summary": "横浜赤レンガ倉庫で12月12日から1月11日まで開催される「パンどろぼう展」について、5組10人への招待券プレゼント企画が実施されている。",
+      "id": "e69fe720c7dab21e3c71b216",
+      "title": "任天堂「第87期 中間報告書」掲載",
+      "summary": "任天堂の「第87期 中間報告書」（PDF）が掲載されました。",
       "topics": [
-        "パンどろぼう"
+        "任天堂ゲーム"
       ],
       "category": "news",
-      "importance": 55,
+      "importance": 4,
       "event": null,
       "product": null,
       "sources": [
         {
-          "id": "56c7b85578d181e6814644a7",
-          "displayName": "Google News RSS",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBzWGVWd25SYkh3eUdwU013NzBQb0drWDYyeThWZmVfMkpLU3Y4WGJhLVdiM0JrOHJ3M1hZWlVwVF9OVVlfOFBuMnlBTnhjaHVLdkw1ckxYbG1HdTBwbXNVRUYtR0s?oc=5",
-          "publishedAt": "2026-12-04T15:00:00Z"
+          "id": "e69fe720c7dab21e3c71b216",
+          "displayName": "任天堂",
+          "url": "https://www.nintendo.co.jp/ir/pdf/2026/breport_m2609.pdf",
+          "publishedAt": "2026-11-30T07:09:02Z"
         }
       ]
     },
     {
-      "id": "cluster-5f74dea46b11499980651c0b",
-      "title": "ポムポムプリン30周年記念コラボウォッチが登場",
-      "summary": "ポムポムプリン30周年を記念した、オリジナルボックスとスリーブ付きのコラボウォッチが紹介されている。",
+      "id": "fa60b223d294d240eb914f0d",
+      "title": "ポケモン30周年「Special Thanksページ」公開",
+      "summary": "ポケモン30周年を記念した「Special Thanksページ」が公開されました。",
       "topics": [
-        "ポムポムプリン"
+        "ポケモン"
       ],
       "category": "news",
-      "importance": 65,
+      "importance": 6,
       "event": null,
       "product": null,
       "sources": [
         {
-          "id": "a9ce79dfad309c4a07e13e2f",
-          "displayName": "Google News RSS",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE45UTNNb0lKMDlPVnhOclpCUUpsVnpsX1RuUy1fc0JDUDVpdXpIOVY0c0xWbk13RzB1OWR5VDBxUlRZQzMtcEVBN3gta3NqLVVHOUJjbzJrVkh3VmR4UzhPaFVVNlN2MmtDRmJ1d29sMERCd01IVUNXc1dRWGRhTjQ?oc=5",
-          "publishedAt": "2026-12-05T02:00:00Z"
-        },
-        {
-          "id": "5f74dea46b11499980651c0b",
-          "displayName": "Google News RSS",
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE0wZ09jYTh5ak9JUDdpbHVDM1FlWll0OThHMnFOUGt5ekJqWTJjUkFGcGZxRXQ0NEZQQjNLNFhrWGxlbGtCaHJGVXRneVhXYmpqaGhNMHJHdw?oc=5",
-          "publishedAt": "2026-12-05T02:02:32Z"
+          "id": "fa60b223d294d240eb914f0d",
+          "displayName": "ポケモン公式",
+          "url": "https://www.pokemon.co.jp/30th/thanks?rss=261204",
+          "publishedAt": "2026-12-04T05:00:00Z"
         }
       ]
     },
     {
-      "id": "cluster-e9a5db48bec826876802a78a",
-      "title": "NICE WEATHERとシナモロール・ポムポムプリンがコラボ、12月11日発売",
-      "summary": "NICE WEATHERとシナモロールやポムポムプリンがコラボレーションし、ぬいぐるみチャームやエコバッグなどが12月11日に発売される。",
+      "id": "d6c134bc500d529b97865275",
+      "title": "テレビアニメ「ポケットモンスター」新情報公開",
+      "summary": "テレビアニメ「ポケットモンスター」の新情報が公開されました。",
       "topics": [
-        "ポムポムプリン"
+        "ポケモン"
       ],
       "category": "news",
-      "importance": 60,
+      "importance": 6,
       "event": null,
       "product": null,
       "sources": [
         {
-          "id": "e9a5db48bec826876802a78a",
-          "displayName": "Google News RSS",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9iampXN1hxaEUtWTQ0UGhWcWdUMkhDMVdsYTdQSGJsM2doUzhmY2E4RW5BVkFLV1oyUUt3a3VQYU5lTzNBc0ozMjdfVmRiQ0F4NWV1NE1wOHdOZkxOMnfSAWNBVV95cUxQOWlDRkdRX25qQ1Y1Y1lJRW41RWhuUzY1aVpkUDIzdkNJZzF2amUtdXhRVzBCUVlHVUFzZnozaGFwRWNweTFqTlVUc210RTU2cDUyY0NIakZoaXlWRXVYT2hVM1E?oc=5",
-          "publishedAt": "2026-12-05T10:30:00Z"
+          "id": "d6c134bc500d529b97865275",
+          "displayName": "ポケモン公式",
+          "url": "https://www.pokemon.co.jp/info/2026/12/261204_a01.html?rss=261204",
+          "publishedAt": "2026-12-04T05:00:00Z"
         }
       ]
     },
     {
-      "id": "cluster-3686d0dd0660723ac07da582",
-      "title": "カフェ・ド・クリエがポムポムプリンと初コラボ",
-      "summary": "カフェ・ド・クリエとポムポムプリンが初コラボレーションし、「ごほうびプリンオレ」やハッピーバッグが登場する。",
+      "id": "2828ed8c24ccf65e7dda515c",
+      "title": "『Pokémon Sleep』にガーディ・ウインディのヒスイのすがたが登場",
+      "summary": "『Pokémon Sleep』にガーディとウインディのヒスイのすがたが登場することが発表されました。",
       "topics": [
-        "ポムポムプリン"
+        "ポケモン"
       ],
       "category": "news",
-      "importance": 60,
+      "importance": 6,
       "event": null,
       "product": null,
       "sources": [
         {
-          "id": "3686d0dd0660723ac07da582",
-          "displayName": "Google News RSS",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAwZE5QX0g4U0VXR3BROEhBMjlfVG5YYWpZT0ZaRmhjU0h2VkNFY0JnZllhWmpYYU9pbHFPcXEzaEpvZWJYSlc2Mk9pU25GNmlXUU9TT1MyT0huWnpPcXp6V1dBUV9CUGM?oc=5",
-          "publishedAt": "2026-12-05T07:00:47Z"
+          "id": "2828ed8c24ccf65e7dda515c",
+          "displayName": "ポケモン公式",
+          "url": "https://www.pokemonsleep.net/news/343537393738363838353333363932343138/?rss=261204",
+          "publishedAt": "2026-12-04T05:00:00Z"
         }
       ]
     },
     {
-      "id": "cluster-46e755a6c92306c7c12974f2",
-      "title": "米子天満屋で「ポムポムプリン POP-UP STORE」12月18日より開催",
-      "summary": "鳥取県の米子天満屋にて、「ポムポムプリン POP-UP STORE」が2026年12月18日から開催される。",
+      "id": "e4376cae38ecdcd6131f60b8",
+      "title": "ポケモンセンターに「POKÉMON NOCTURNE」グッズが登場",
+      "summary": "夜行性のポケモンたちにフォーカスしたグッズシリーズ「POKÉMON NOCTURNE」がポケモンセンターに登場します。",
       "topics": [
-        "ポムポムプリン"
+        "ポケモン"
       ],
       "category": "news",
-      "importance": 50,
+      "importance": 5,
       "event": null,
       "product": null,
       "sources": [
         {
-          "id": "46e755a6c92306c7c12974f2",
-          "displayName": "Google News RSS",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5fOHROTGpJNkpMT3R6S0V3Z1pTUVpodUl3SkhqZWVJOWZUakE4TFl0NlN4MDNib3NDS0cyWmd1Yng3dTBMc05ib3lqTjQxZnJJV3NET0dYX3A?oc=5",
-          "publishedAt": "2026-12-05T05:55:37Z"
+          "id": "e4376cae38ecdcd6131f60b8",
+          "displayName": "ポケモン公式",
+          "url": "https://www.pokemon.co.jp/goods/2026/12/261204_go01.html?rss=261204",
+          "publishedAt": "2026-12-04T05:00:00Z"
         }
       ]
     },
     {
-      "id": "cluster-c983eb5f3e76612805ffc7c5",
-      "title": "キャナルシティ博多でポムポムプリン30周年クリスマス企画が開幕",
-      "summary": "福岡市博多区のキャナルシティ博多にて、ポムポムプリン30周年とコラボレーションしたクリスマス企画の点灯式や館内装飾が実施されている。",
+      "id": "b5cc73f30715bc12dfd457d3",
+      "title": "モンコレにポケモン30周年記念「つづくピカチュウ」が登場",
+      "summary": "タカラトミーの「モンコレ」シリーズに、ポケモン30周年を記念した「つづくピカチュウ」が登場します。",
       "topics": [
-        "ポムポムプリン"
+        "ポケモン"
       ],
       "category": "news",
-      "importance": 55,
+      "importance": 4,
       "event": null,
       "product": null,
       "sources": [
         {
-          "id": "c983eb5f3e76612805ffc7c5",
-          "displayName": "Google News RSS",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQR0lWejk2YmQtNzJESmRlcTFMUzhkRzBrbEVuSmpZelFXVS1FeDNaYkpDQlVfVFFsTWxkQjJ2OWZsSWkyZUg5MnNfRk5aYzM0NDF0N3JndGVGU1p3dk9GbHFnOGVsM191aDczRVhkdnJhZkFLdi0wNkZ0MHU0TEZZdg?oc=5",
-          "publishedAt": "2026-12-05T03:00:09Z"
+          "id": "b5cc73f30715bc12dfd457d3",
+          "displayName": "ポケモン公式",
+          "url": "https://www.takaratomy.co.jp/products/pokemon/moncolle_ex/lineup/pokemon_30th/tsuzuku_pikachu/?rss=261204",
+          "publishedAt": "2026-12-04T05:00:00Z"
         }
       ]
     },
     {
-      "id": "cluster-d11f4e528e09b280ce588de4",
-      "title": "『星のカービィ』めじるしアクセサリー全5種が登場",
-      "summary": "カービィやバンダナワドルディ、エフィリンなど全5種をラインナップした、ふわっふわ仕様の『星のカービィ』めじるしアクセサリーが紹介されている。",
+      "id": "5d533883513206ce6d031186",
+      "title": "ポケモン30周年記念「モンコレ進化セット」「モンコレ伝説セット」登場",
+      "summary": "ポケモン30周年を記念したタカラトミーの「モンコレ進化セット」と「モンコレ伝説セット」が登場します。",
       "topics": [
-        "カービィ"
+        "ポケモン"
       ],
       "category": "news",
-      "importance": 55,
+      "importance": 4,
       "event": null,
       "product": null,
       "sources": [
         {
-          "id": "d11f4e528e09b280ce588de4",
-          "displayName": "Google News RSS",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA0VUkycEdza0ZSajhnRDh0QVNnc25LeWU5a0xzaXJXTnZxZUdNdmF5SThGc3lUbDVuYV9vX29tdG93LUVjdld5TTd3UU1JS1hmODZaZ3ZjcmUySVNlXzA3QXV1VjVwQ2FhRmc?oc=5",
-          "publishedAt": "2026-12-06T00:40:02Z"
+          "id": "5d533883513206ce6d031186",
+          "displayName": "ポケモン公式",
+          "url": "https://www.takaratomy.co.jp/products/pokemon/moncolle_ex/lineup/pokemon_30th/?rss=261204",
+          "publishedAt": "2026-12-04T05:00:00Z"
+        }
+      ]
+    },
+    {
+      "id": "fdf1a643071535a41c6a3b3c",
+      "title": "サンスター文具からポケモン30周年記念ステーショナリーが登場",
+      "summary": "サンスター文具より、ポケモン30周年を記念したステーショナリーが登場します。",
+      "topics": [
+        "ポケモン"
+      ],
+      "category": "news",
+      "importance": 4,
+      "event": null,
+      "product": null,
+      "sources": [
+        {
+          "id": "fdf1a643071535a41c6a3b3c",
+          "displayName": "ポケモン公式",
+          "url": "https://www.sun-star-st.jp/items/260918015624/?rss=261204",
+          "publishedAt": "2026-12-04T05:00:00Z"
+        }
+      ]
+    },
+    {
+      "id": "b0549f98d0d564552f81280c",
+      "title": "「ポケモンキッズ 30周年スペシャル vol.4編」が登場",
+      "summary": "バンダイより「ポケモンキッズ 30周年スペシャル vol.4編」が登場します。",
+      "topics": [
+        "ポケモン"
+      ],
+      "category": "news",
+      "importance": 4,
+      "event": null,
+      "product": null,
+      "sources": [
+        {
+          "id": "b0549f98d0d564552f81280c",
+          "displayName": "ポケモン公式",
+          "url": "https://www.bandai.co.jp/candy/products/2026/4570117932410000.html?rss=261204",
+          "publishedAt": "2026-12-04T05:00:00Z"
+        }
+      ]
+    },
+    {
+      "id": "c7e0ea7ba13f9e62d75839f5",
+      "title": "ポケモンのパスで16スキー場が滑り放題「NSDキッズプログラム」開催中",
+      "summary": "ポケモンのパスで16のスキー場が滑り放題となる「NSDキッズプログラム」が開催されています。",
+      "topics": [
+        "ポケモン"
+      ],
+      "category": "news",
+      "importance": 4,
+      "event": null,
+      "product": null,
+      "sources": [
+        {
+          "id": "c7e0ea7ba13f9e62d75839f5",
+          "displayName": "ポケモン公式",
+          "url": "https://www.nippon-ski.jp/kids/?rss=261204",
+          "publishedAt": "2026-12-04T05:00:00Z"
+        }
+      ]
+    },
+    {
+      "id": "b21155b33325593e4dae21d4",
+      "title": "鹿島槍スキー場で「ポケモンスノーアドベンチャー」がオープン",
+      "summary": "鹿島槍スキー場にて「ポケモンスノーアドベンチャー」がオープンしました。",
+      "topics": [
+        "ポケモン"
+      ],
+      "category": "news",
+      "importance": 4,
+      "event": null,
+      "product": null,
+      "sources": [
+        {
+          "id": "b21155b33325593e4dae21d4",
+          "displayName": "ポケモン公式",
+          "url": "https://www.kashimayari.net/snow/snowadventure/?rss=261204",
+          "publishedAt": "2026-12-04T05:00:00Z"
+        }
+      ]
+    },
+    {
+      "id": "4db8b884f9bb0f66ed1b629a",
+      "title": "ポケモンパン12月の新商品が登場",
+      "summary": "第一パンからポケモンパンの12月の新商品が登場しました。",
+      "topics": [
+        "ポケモン"
+      ],
+      "category": "news",
+      "importance": 4,
+      "event": null,
+      "product": null,
+      "sources": [
+        {
+          "id": "4db8b884f9bb0f66ed1b629a",
+          "displayName": "ポケモン公式",
+          "url": "https://www.daiichipan.co.jp/products/pokemon_lineup/?rss=261204",
+          "publishedAt": "2026-12-04T05:00:00Z"
+        }
+      ]
+    },
+    {
+      "id": "2301f7f57094ecc5f91629bc",
+      "title": "CASETiFYからPokémonコレクションが登場",
+      "summary": "CASETiFYよりPokémonコレクションが登場します。",
+      "topics": [
+        "ポケモン"
+      ],
+      "category": "news",
+      "importance": 4,
+      "event": null,
+      "product": null,
+      "sources": [
+        {
+          "id": "2301f7f57094ecc5f91629bc",
+          "displayName": "ポケモン公式",
+          "url": "https://www.casetify.com/co-lab/pokemon-2026?rss=261204",
+          "publishedAt": "2026-12-04T05:00:00Z"
+        }
+      ]
+    },
+    {
+      "id": "1464d51d4361cc358273c648",
+      "title": "2026年も「ポケモン クリスマス アイスクリームケーキ」が登場",
+      "summary": "サーティワン アイスクリームより、2026年の「ポケモン クリスマス アイスクリームケーキ」が登場します。",
+      "topics": [
+        "ポケモン"
+      ],
+      "category": "news",
+      "importance": 4,
+      "event": null,
+      "product": null,
+      "sources": [
+        {
+          "id": "1464d51d4361cc358273c648",
+          "displayName": "ポケモン公式",
+          "url": "https://www.br31.jp/contents/product/campaign/26xm02.html?rss=261204",
+          "publishedAt": "2026-12-04T05:00:00Z"
+        }
+      ]
+    },
+    {
+      "id": "75ec1a4c9d3fdfaaf540b9a3",
+      "title": "セガより小物を入れられる窓付きショルダーバッグ3種類が登場",
+      "summary": "セガのプライズとして、小物を入れられる窓付きのショルダーバッグ3種類が登場します。",
+      "topics": [
+        "ポケモン"
+      ],
+      "category": "news",
+      "importance": 3,
+      "event": null,
+      "product": null,
+      "sources": [
+        {
+          "id": "75ec1a4c9d3fdfaaf540b9a3",
+          "displayName": "ポケモン公式",
+          "url": "https://segaplaza.jp/prize/D123446/?rss=261204",
+          "publishedAt": "2026-12-04T05:00:00Z"
+        }
+      ]
+    },
+    {
+      "id": "3a0ecd5b6592e2d26f1355ad",
+      "title": "ポケットモンスターぬいぐるみにフシギダネ・チコリータ・ハネッコが登場",
+      "summary": "バンプレストのポケットモンスターぬいぐるみに、フシギダネ・チコリータ・ハネッコが登場します。",
+      "topics": [
+        "ポケモン"
+      ],
+      "category": "news",
+      "importance": 3,
+      "event": null,
+      "product": null,
+      "sources": [
+        {
+          "id": "3a0ecd5b6592e2d26f1355ad",
+          "displayName": "ポケモン公式",
+          "url": "https://bsp-prize.jp/item/2842106/?rss=261204",
+          "publishedAt": "2026-12-04T05:00:00Z"
         }
       ]
     }
