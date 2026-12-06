@@ -1,58 +1,57 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T22:00:09.729313Z",
+  "generatedAt": "2026-12-06T00:52:40.405401Z",
   "clusters": [
     {
-      "id": "3356d6c27b64f08c959dd749",
-      "title": "Switch 2用ソフト『星のカービィ ワールドビヨンド』の発売日が2027年3月4日に決定",
-      "summary": "Nintendo Switch 2用ソフト『星のカービィ ワールドビヨンド』の発売日が2027年3月4日に決定し、予約受付が開始された。",
+      "id": "cluster-d5a812133a0b43f6745c1840",
+      "title": "『ぽこ あ ポケモン エキスパンションパス』第2弾情報と無料アップデートを発表",
+      "summary": "『ぽこ あ ポケモン エキスパンションパス』第2弾の最新情報が公開され、『ぽこ あ ポケモン』の無料アップデートが12月9日に配信予定であることが案内された。",
       "topics": [
-        "カービィ",
+        "ポケモン",
         "任天堂ゲーム"
       ],
       "category": "news",
-      "importance": 8,
+      "importance": 85,
       "event": null,
       "product": null,
       "sources": [
         {
-          "id": "3356d6c27b64f08c959dd749",
-          "displayName": "Google News RSS",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE44RDZuUWNhNnhuSjFudnNDcW44X09NcmhjWXhVc295dEdPQTNWUlBHVkRvcEc1VVQ5eHhSUW9IZlhRekxpTnJzNF9CYXpncWlmNXNvT3c5Q3pHb1J5ZXlhRlhzX3JEMlY1XzFZOXc0cnFhQQ?oc=5",
-          "publishedAt": "2026-12-04T06:19:10Z"
+          "id": "d5a812133a0b43f6745c1840",
+          "displayName": "任天堂",
+          "url": "https://www.nintendo.com/jp/topics/article/e65524ea-234a-4fe0-8f22-81a14ffd06c4",
+          "publishedAt": "2026-12-03T01:28:45Z"
         }
       ]
     },
     {
-      "id": "fadd14f42e47ec518bb18dcd",
-      "title": "『モンスターハンターワイルズ』Switch 2版が12月4日発売",
-      "summary": "『モンスターハンターワイルズ』のNintendo Switch 2版が12月4日に発売された。",
+      "id": "cluster-9c5cd7f98a601f9fdbc5d9f5",
+      "title": "Nintendo Switch 2版『モンスターハンターワイルズ』発売",
+      "summary": "Nintendo Switch 2向けソフト『モンスターハンターワイルズ』（対象年齢15歳以上）が12月4日に発売された。",
       "topics": [
         "任天堂ゲーム"
       ],
       "category": "news",
-      "importance": 8,
+      "importance": 85,
       "event": null,
       "product": null,
       "sources": [
         {
-          "id": "fadd14f42e47ec518bb18dcd",
-          "displayName": "Google News RSS",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE82UUZ5bEZjOGgtUnBXbk1lZzFaaVp4ZVdyN2I1Rlk3cDZHdWtTN09PY3AyU2xFSGtob0I2MFktSUpHSkdDZ21vSERkTWxORkl0T0pSemVuTFQ4N19uVTg4SA?oc=5",
-          "publishedAt": "2026-12-05T21:33:18Z"
+          "id": "9c5cd7f98a601f9fdbc5d9f5",
+          "displayName": "任天堂",
+          "url": "https://www.nintendo.com/jp/topics/article/b62a634b-97db-47ca-af94-5dd83b650bcb",
+          "publishedAt": "2026-12-04T01:04:33Z"
         }
       ]
     },
     {
-      "id": "8bf796f7017ff6f327c409ad",
+      "id": "cluster-8bf796f7017ff6f327c409ad",
       "title": "カービィ役・大本眞基子さんのSNSにキーカード反対派が嫌がらせ",
-      "summary": "キーカードへの反対派がカービィ役の声優・大本眞基子さんのSNSに嫌がらせを行い、大荒れとなる一方で声優への迷惑行為を批判・擁護する声も多く上がっている。",
+      "summary": "カービィ役を務める声優・大本眞基子さんのSNSに対し、キーカード反対派による嫌がらせが行われており、声優への迷惑行為を批判し擁護する声も多数上がっている。",
       "topics": [
-        "カービィ",
-        "任天堂ゲーム"
+        "カービィ"
       ],
       "category": "news",
-      "importance": 7,
+      "importance": 80,
       "event": null,
       "product": null,
       "sources": [
@@ -83,41 +82,15 @@
       ]
     },
     {
-      "id": "8d7a6cfc90804a7c0357bfce",
-      "title": "Nintendo Switch 2の新作でゲームキーカード採用が拡大、任天堂も推奨か",
-      "summary": "Nintendo Switch 2の新作ソフトではコストが安いゲームキーカードの採用が広がっており、任天堂も出版社に採用を強く推奨・働きかけていると報じられている。",
-      "topics": [
-        "任天堂ゲーム"
-      ],
-      "category": "news",
-      "importance": 7,
-      "event": null,
-      "product": null,
-      "sources": [
-        {
-          "id": "8d7a6cfc90804a7c0357bfce",
-          "displayName": "Google News RSS",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9NOC1xTjZtOVhPbmhQeEo1ZmhIOTZSUldHQ0tWc0l6bHRtcEZYVE9VTVB4Vm1VZTRKSnhNV3hyalV1UnJrUUtkQlVnTl8xaVE1ejUwbmNXRmgxTzNzS2FmdHQwUWdiTThoOGJ6Z2hmcElBczBNcm11Rl9Pbw?oc=5",
-          "publishedAt": "2026-12-04T22:45:00Z"
-        },
-        {
-          "id": "b8b3b794879f811f79f406b9",
-          "displayName": "Google News RSS",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1pY1dKQmszMGVwS0RCemRZUVllMnVGYnc4WFdnUW1pSFk4RzBaeUJFWGczWU1vMy0wZkVMc2Q4WFZyOWpVVXJYQU1xemhOOElOSmEwa09Nb3JqSXY2emVxYXlhaXFvQlZydkZGMTl6Z3kyeDhz?oc=5",
-          "publishedAt": "2026-12-04T14:25:00Z"
-        }
-      ]
-    },
-    {
-      "id": "53bec4dc339636a461ddef74",
-      "title": "カービィ新作のキーカード採用とゲームカード価格高騰",
-      "summary": "ゲームカードの価格が1年で7倍に高騰する中、カービィ新作におけるキーカード採用について報じられている。",
+      "id": "cluster-53bec4dc339636a461ddef74",
+      "title": "カービィ新作のキーカード採用とゲームカード価格高騰に関する報道",
+      "summary": "ゲームカードの価格が1年で7倍に高騰していることを背景に、カービィ新作におけるキーカード採用について報じられた。",
       "topics": [
         "カービィ",
         "任天堂ゲーム"
       ],
       "category": "news",
-      "importance": 6,
+      "importance": 75,
       "event": null,
       "product": null,
       "sources": [
@@ -130,106 +103,240 @@
       ]
     },
     {
-      "id": "117d4f1939deaebc943f6d12",
-      "title": "金沢の国立工芸館に「ポケモン」常設展示を提案",
-      "summary": "県政懇談会において、機能強化策として金沢市の国立工芸館に「ポケモン」の常設展示を設ける案が提案された。",
+      "id": "cluster-d6c134bc500d529b97865275",
+      "title": "テレビアニメ「ポケットモンスター」の新情報を公開",
+      "summary": "テレビアニメ「ポケットモンスター」に関する最新情報が公開された。",
       "topics": [
         "ポケモン"
       ],
       "category": "news",
-      "importance": 6,
+      "importance": 70,
       "event": null,
       "product": null,
       "sources": [
         {
-          "id": "117d4f1939deaebc943f6d12",
-          "displayName": "Google News RSS",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8yZVhQM0NPUzVMUUw0emN6WFAtRDZDMVFEUDNUOUY3VERvTWMybEU2WnJRakRkaDJLZTFETzZrR0hXdHA0MF9XbE1Bb016bEJWTno2dnFSbk1UbGFuN1o2bXRtMElkcWRPQXZ1X0dySk0wUWxsRTIwNWU4Q2NhamM?oc=5",
-          "publishedAt": "2026-12-05T20:07:52Z"
+          "id": "d6c134bc500d529b97865275",
+          "displayName": "ポケモン公式",
+          "url": "https://www.pokemon.co.jp/info/2026/12/261204_a01.html?rss=261204",
+          "publishedAt": "2026-12-04T05:00:00Z"
         }
       ]
     },
     {
-      "id": "6b8761290ab6c3c3a04b192c",
-      "title": "任天堂『ピクトニコ！』に新機能「顔ラボ」追加",
-      "summary": "任天堂の『ピクトニコ！』に新機能「顔ラボ」が追加され、ペットやイラストの顔も使用できるようになった。",
+      "id": "cluster-b5cc73f30715bc12dfd457d3",
+      "title": "ポケモン30周年記念モンコレ「つづくピカチュウ」が登場",
+      "summary": "ポケモン30周年を記念したモンコレの新商品「つづくピカチュウ」が登場する。",
+      "topics": [
+        "ポケモン"
+      ],
+      "category": "news",
+      "importance": 65,
+      "event": null,
+      "product": null,
+      "sources": [
+        {
+          "id": "b5cc73f30715bc12dfd457d3",
+          "displayName": "ポケモン公式",
+          "url": "https://www.takaratomy.co.jp/products/pokemon/moncolle_ex/lineup/pokemon_30th/tsuzuku_pikachu/?rss=261204",
+          "publishedAt": "2026-12-04T05:00:00Z"
+        }
+      ]
+    },
+    {
+      "id": "cluster-5d533883513206ce6d031186",
+      "title": "ポケモン30周年記念「モンコレ進化セット」「モンコレ伝説セット」登場",
+      "summary": "ポケモン30周年を記念した「モンコレ進化セット」および「モンコレ伝説セット」が登場する。",
+      "topics": [
+        "ポケモン"
+      ],
+      "category": "news",
+      "importance": 65,
+      "event": null,
+      "product": null,
+      "sources": [
+        {
+          "id": "5d533883513206ce6d031186",
+          "displayName": "ポケモン公式",
+          "url": "https://www.takaratomy.co.jp/products/pokemon/moncolle_ex/lineup/pokemon_30th/?rss=261204",
+          "publishedAt": "2026-12-04T05:00:00Z"
+        }
+      ]
+    },
+    {
+      "id": "cluster-fdf1a643071535a41c6a3b3c",
+      "title": "サンスター文具からポケモン30周年記念ステーショナリーが登場",
+      "summary": "サンスター文具より、ポケモン30周年を記念したステーショナリーシリーズが登場する。",
+      "topics": [
+        "ポケモン"
+      ],
+      "category": "news",
+      "importance": 60,
+      "event": null,
+      "product": null,
+      "sources": [
+        {
+          "id": "fdf1a643071535a41c6a3b3c",
+          "displayName": "ポケモン公式",
+          "url": "https://www.sun-star-st.jp/items/260918015624/?rss=261204",
+          "publishedAt": "2026-12-04T05:00:00Z"
+        }
+      ]
+    },
+    {
+      "id": "cluster-2828ed8c24ccf65e7dda515c",
+      "title": "『Pokémon Sleep』にガーディ・ウインディ（ヒスイのすがた）が登場",
+      "summary": "『Pokémon Sleep』に、ガーディおよびウインディのヒスイのすがたが新たに登場する。",
+      "topics": [
+        "ポケモン"
+      ],
+      "category": "news",
+      "importance": 65,
+      "event": null,
+      "product": null,
+      "sources": [
+        {
+          "id": "2828ed8c24ccf65e7dda515c",
+          "displayName": "ポケモン公式",
+          "url": "https://www.pokemonsleep.net/news/343537393738363838353333363932343138/?rss=261204",
+          "publishedAt": "2026-12-04T05:00:00Z"
+        }
+      ]
+    },
+    {
+      "id": "cluster-e4376cae38ecdcd6131f60b8",
+      "title": "夜行性ポケモンのグッズ「POKÉMON NOCTURNE」がポケモンセンターに登場",
+      "summary": "夜行性のポケモンたちにフォーカスしたグッズシリーズ「POKÉMON NOCTURNE」が、ポケモンセンターに登場する。",
+      "topics": [
+        "ポケモン"
+      ],
+      "category": "news",
+      "importance": 60,
+      "event": null,
+      "product": null,
+      "sources": [
+        {
+          "id": "e4376cae38ecdcd6131f60b8",
+          "displayName": "ポケモン公式",
+          "url": "https://www.pokemon.co.jp/goods/2026/12/261204_go01.html?rss=261204",
+          "publishedAt": "2026-12-04T05:00:00Z"
+        }
+      ]
+    },
+    {
+      "id": "cluster-13531c684b5b387b06d17a8c",
+      "title": "クリスマスプレゼント向けSwitch 2 / Switchソフト特集（2026年版）",
+      "summary": "任天堂が2026年のクリスマスプレゼントにおすすめのNintendo Switch 2およびNintendo Switchソフトを紹介している。",
       "topics": [
         "任天堂ゲーム"
       ],
       "category": "news",
-      "importance": 5,
+      "importance": 60,
       "event": null,
       "product": null,
       "sources": [
         {
-          "id": "6b8761290ab6c3c3a04b192c",
-          "displayName": "Google News RSS",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5zVnZfUlFINFVKUDJwQ21vWVdqTlI0Zmlza1FEbUNXdUlFWjFhU2lDYkU1NExCaFJVZ2FZUV93MFUwdXRlSm0wc3ZNMEZoZTJkMUJ1QU5uSVFHdw?oc=5",
-          "publishedAt": "2026-12-05T04:47:00Z"
+          "id": "13531c684b5b387b06d17a8c",
+          "displayName": "任天堂",
+          "url": "https://www.nintendo.com/jp/topics/article/a712f84a-8623-4393-8a73-831d6695a9c4",
+          "publishedAt": "2026-12-04T01:06:35Z"
         }
       ]
     },
     {
-      "id": "5e72b3de528e8b9aaeee354a",
-      "title": "しまむらで「パンどろぼう」コラボアイテム新作が販売",
-      "summary": "しまむらで「パンどろぼう」のコラボ新作アイテムとして、冬の寝具やダイカットクッション、ひざ掛けサイズブランケットなどが12月8日から販売される。",
+      "id": "cluster-100050bcc74cb435ac9d571c",
+      "title": "プレゼントにおすすめの「マイマリオ」グッズを紹介",
+      "summary": "クリスマスプレゼントや子どもへの贈り物におすすめの「マイマリオ」のグッズが任天堂トピックスで紹介されている。",
       "topics": [
-        "パンどろぼう"
+        "任天堂ゲーム"
       ],
       "category": "news",
-      "importance": 5,
+      "importance": 55,
       "event": null,
       "product": null,
       "sources": [
         {
-          "id": "5e72b3de528e8b9aaeee354a",
-          "displayName": "Google News RSS",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9uUEFvWUtiZUt4TlZnNTJLYWR0bUszb2U0QkVuOWxNWnIwcW9Ta2djNWdmbjZpRElCQnlZc3dCRjFJOG5tUTY3dTEzd0NZUnFWM0UyZHB3SnNCT0NRVmVaSTFnR1B4azRZRHViOUZFOWd2TUFUc0tPYTdMWW9CMFU?oc=5",
-          "publishedAt": "2026-12-04T08:15:00Z"
-        },
+          "id": "100050bcc74cb435ac9d571c",
+          "displayName": "任天堂",
+          "url": "https://www.nintendo.com/jp/topics/article/06e0adde-4d46-498d-b155-ff5b0f97a869",
+          "publishedAt": "2026-12-04T01:05:40Z"
+        }
+      ]
+    },
+    {
+      "id": "cluster-bb635948b95f5a719d0bba4d",
+      "title": "ニンテンドーeショップ新作ソフト情報 12月4日号",
+      "summary": "任天堂が12月4日付けのニンテンドーeショップ新作ソフト情報を公開した。",
+      "topics": [
+        "任天堂ゲーム"
+      ],
+      "category": "news",
+      "importance": 55,
+      "event": null,
+      "product": null,
+      "sources": [
+        {
+          "id": "bb635948b95f5a719d0bba4d",
+          "displayName": "任天堂",
+          "url": "https://www.nintendo.com/jp/topics/article/3b948d94-f3c5-4a83-aeaa-6e49d8bcfdda",
+          "publishedAt": "2026-12-04T01:03:48Z"
+        }
+      ]
+    },
+    {
+      "id": "cluster-4deb15363730669f7a18d37d",
+      "title": "『Pictonico!』に新機能追加、ゲームパック第3弾も配信開始",
+      "summary": "『Pictonico!』にペットに関する新機能が追加され、ゲームパック第3弾の配信も開始された。",
+      "topics": [
+        "任天堂ゲーム"
+      ],
+      "category": "news",
+      "importance": 55,
+      "event": null,
+      "product": null,
+      "sources": [
+        {
+          "id": "4deb15363730669f7a18d37d",
+          "displayName": "任天堂",
+          "url": "https://www.nintendo.com/jp/topics/article/1e10618c-0049-4170-bcf3-65ca0d62eba5",
+          "publishedAt": "2026-12-03T01:36:04Z"
+        }
+      ]
+    },
+    {
+      "id": "cluster-8d261505a9af5bf2b7756c63",
+      "title": "しまむらで「パンどろぼう」コラボアイテムが12月8日発売",
+      "summary": "しまむらにて、ダイカットクッションやひざ掛けサイズブランケット、冬の寝具など全5アイテムの「パンどろぼう」コラボ新作が12月8日より385円から販売される。",
+      "topics": [
+        "パンどろぼう"
+      ],
+      "category": "news",
+      "importance": 65,
+      "event": null,
+      "product": null,
+      "sources": [
         {
           "id": "8d261505a9af5bf2b7756c63",
           "displayName": "Google News RSS",
           "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1sdktiVWp5WTkzdW9NUHpJXzVyVEdnWmtiT25ISjI2MUViOHNnYktWTXdJT1piaVcxSUY4c0tSQ2w1aWlvOHoyb1VrYXoycDMyRFg0cWR2WXNqUTd6VmhmWmtPM2x2UnNZUmc?oc=5",
           "publishedAt": "2026-12-04T02:20:03Z"
-        }
-      ]
-    },
-    {
-      "id": "962cb70ec200af41af4679f2",
-      "title": "米子天満屋で「ポムポムプリン POP-UP STORE」が12月18日から開催",
-      "summary": "ポムポムプリン主催の音楽フェス「ポムフェス」をテーマにした「ポムポムプリン POP-UP STORE」が、米子天満屋で2026年12月18日から開催される。",
-      "topics": [
-        "ポムポムプリン"
-      ],
-      "category": "news",
-      "importance": 5,
-      "event": null,
-      "product": null,
-      "sources": [
-        {
-          "id": "962cb70ec200af41af4679f2",
-          "displayName": "Google News RSS",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9VV0poRDVCVTlobElGalZldl8ya3NuaGxYV09TUHRUTHNqTHpnS19icnZOLXVGQ3JlRzdpalV2RzljSFNBRHpaWEtDRkRfX3RRWS1LZVMzRHluZEJuRGlsSU9aeUFKOU5MbmtXXzl1TTNvbVZOY2c?oc=5",
-          "publishedAt": "2026-12-05T06:57:33Z"
         },
         {
-          "id": "46e755a6c92306c7c12974f2",
+          "id": "5e72b3de528e8b9aaeee354a",
           "displayName": "Google News RSS",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5fOHROTGpJNkpMT3R6S0V3Z1pTUVpodUl3SkhqZWVJOWZUakE4TFl0NlN4MDNib3NDS0cyWmd1Yng3dTBMc05ib3lqTjQxZnJJV3NET0dYX3A?oc=5",
-          "publishedAt": "2026-12-05T05:55:37Z"
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9uUEFvWUtiZUt4TlZnNTJLYWR0bUszb2U0QkVuOWxNWnIwcW9Ta2djNWdmbjZpRElCQnlZc3dCRjFJOG5tUTY3dTEzd0NZUnFWM0UyZHB3SnNCT0NRVmVaSTFnR1B4azRZRHViOUZFOWd2TUFUc0tPYTdMWW9CMFU?oc=5",
+          "publishedAt": "2026-12-04T08:15:00Z"
         }
       ]
     },
     {
-      "id": "cc16659b5c4e57613d35d163",
-      "title": "ファミリーマートに『パンどろぼう』コラボパン2種が登場",
-      "summary": "ファミリーマートで『パンどろぼう』とのコラボパン2種が発売される。",
+      "id": "cluster-cc16659b5c4e57613d35d163",
+      "title": "ファミリーマートで『パンどろぼう』コラボパン2種が登場",
+      "summary": "『パンどろぼう』とファミリーマートのコラボレーションによるパン2種が登場する。",
       "topics": [
         "パンどろぼう"
       ],
       "category": "news",
-      "importance": 5,
+      "importance": 60,
       "event": null,
       "product": null,
       "sources": [
@@ -242,14 +349,14 @@
       ]
     },
     {
-      "id": "a795a6208536b496528ffc12",
-      "title": "『パンどろぼうMOOK まずい顔ぬいぐるみポーチ付き』12月16日発売",
-      "summary": "まずい顔のぬいぐるみポーチが付属する「パンどろぼうMOOK」が12月16日に発売される。",
+      "id": "cluster-a795a6208536b496528ffc12",
+      "title": "「パンどろぼうMOOK まずい顔ぬいぐるみポーチ付き」12月16日発売",
+      "summary": "「まずい顔ぬいぐるみポーチ」が付属する『パンどろぼうMOOK』が12月16日に発売される。",
       "topics": [
         "パンどろぼう"
       ],
       "category": "news",
-      "importance": 4,
+      "importance": 55,
       "event": null,
       "product": null,
       "sources": [
@@ -262,14 +369,60 @@
       ]
     },
     {
-      "id": "e9a5db48bec826876802a78a",
-      "title": "NICE WEATHERとシナモロール・ポムポムプリンのコラボグッズが12月11日発売",
-      "summary": "NICE WEATHERとシナモロールやポムポムプリンがコラボしたぬいぐるみチャームやエコバッグが12月11日に発売される。",
+      "id": "cluster-56c7b85578d181e6814644a7",
+      "title": "横浜赤レンガ倉庫で「パンどろぼう展」12月12日〜1月11日開催",
+      "summary": "横浜赤レンガ倉庫で12月12日から1月11日まで開催される「パンどろぼう展」について、5組10人への招待券プレゼント企画が実施されている。",
+      "topics": [
+        "パンどろぼう"
+      ],
+      "category": "news",
+      "importance": 55,
+      "event": null,
+      "product": null,
+      "sources": [
+        {
+          "id": "56c7b85578d181e6814644a7",
+          "displayName": "Google News RSS",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBzWGVWd25SYkh3eUdwU013NzBQb0drWDYyeThWZmVfMkpLU3Y4WGJhLVdiM0JrOHJ3M1hZWlVwVF9OVVlfOFBuMnlBTnhjaHVLdkw1ckxYbG1HdTBwbXNVRUYtR0s?oc=5",
+          "publishedAt": "2026-12-04T15:00:00Z"
+        }
+      ]
+    },
+    {
+      "id": "cluster-5f74dea46b11499980651c0b",
+      "title": "ポムポムプリン30周年記念コラボウォッチが登場",
+      "summary": "ポムポムプリン30周年を記念した、オリジナルボックスとスリーブ付きのコラボウォッチが紹介されている。",
       "topics": [
         "ポムポムプリン"
       ],
       "category": "news",
-      "importance": 4,
+      "importance": 65,
+      "event": null,
+      "product": null,
+      "sources": [
+        {
+          "id": "a9ce79dfad309c4a07e13e2f",
+          "displayName": "Google News RSS",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE45UTNNb0lKMDlPVnhOclpCUUpsVnpsX1RuUy1fc0JDUDVpdXpIOVY0c0xWbk13RzB1OWR5VDBxUlRZQzMtcEVBN3gta3NqLVVHOUJjbzJrVkh3VmR4UzhPaFVVNlN2MmtDRmJ1d29sMERCd01IVUNXc1dRWGRhTjQ?oc=5",
+          "publishedAt": "2026-12-05T02:00:00Z"
+        },
+        {
+          "id": "5f74dea46b11499980651c0b",
+          "displayName": "Google News RSS",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE0wZ09jYTh5ak9JUDdpbHVDM1FlWll0OThHMnFOUGt5ekJqWTJjUkFGcGZxRXQ0NEZQQjNLNFhrWGxlbGtCaHJGVXRneVhXYmpqaGhNMHJHdw?oc=5",
+          "publishedAt": "2026-12-05T02:02:32Z"
+        }
+      ]
+    },
+    {
+      "id": "cluster-e9a5db48bec826876802a78a",
+      "title": "NICE WEATHERとシナモロール・ポムポムプリンがコラボ、12月11日発売",
+      "summary": "NICE WEATHERとシナモロールやポムポムプリンがコラボレーションし、ぬいぐるみチャームやエコバッグなどが12月11日に発売される。",
+      "topics": [
+        "ポムポムプリン"
+      ],
+      "category": "news",
+      "importance": 60,
       "event": null,
       "product": null,
       "sources": [
@@ -282,14 +435,14 @@
       ]
     },
     {
-      "id": "3686d0dd0660723ac07da582",
+      "id": "cluster-3686d0dd0660723ac07da582",
       "title": "カフェ・ド・クリエがポムポムプリンと初コラボ",
-      "summary": "カフェ・ド・クリエがポムポムプリンと初めてコラボし、「ごほうびプリンオレ」やハッピーバッグが登場する。",
+      "summary": "カフェ・ド・クリエとポムポムプリンが初コラボレーションし、「ごほうびプリンオレ」やハッピーバッグが登場する。",
       "topics": [
         "ポムポムプリン"
       ],
       "category": "news",
-      "importance": 4,
+      "importance": 60,
       "event": null,
       "product": null,
       "sources": [
@@ -302,14 +455,34 @@
       ]
     },
     {
-      "id": "c983eb5f3e76612805ffc7c5",
-      "title": "キャナルシティ博多×ポムポムプリン30周年クリスマスが開幕",
-      "summary": "福岡市博多区のキャナルシティ博多でポムポムプリン30周年のクリスマス企画が開幕し、点灯式や館内装飾のレポートが公開された。",
+      "id": "cluster-46e755a6c92306c7c12974f2",
+      "title": "米子天満屋で「ポムポムプリン POP-UP STORE」12月18日より開催",
+      "summary": "鳥取県の米子天満屋にて、「ポムポムプリン POP-UP STORE」が2026年12月18日から開催される。",
       "topics": [
         "ポムポムプリン"
       ],
       "category": "news",
-      "importance": 4,
+      "importance": 50,
+      "event": null,
+      "product": null,
+      "sources": [
+        {
+          "id": "46e755a6c92306c7c12974f2",
+          "displayName": "Google News RSS",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5fOHROTGpJNkpMT3R6S0V3Z1pTUVpodUl3SkhqZWVJOWZUakE4TFl0NlN4MDNib3NDS0cyWmd1Yng3dTBMc05ib3lqTjQxZnJJV3NET0dYX3A?oc=5",
+          "publishedAt": "2026-12-05T05:55:37Z"
+        }
+      ]
+    },
+    {
+      "id": "cluster-c983eb5f3e76612805ffc7c5",
+      "title": "キャナルシティ博多でポムポムプリン30周年クリスマス企画が開幕",
+      "summary": "福岡市博多区のキャナルシティ博多にて、ポムポムプリン30周年とコラボレーションしたクリスマス企画の点灯式や館内装飾が実施されている。",
+      "topics": [
+        "ポムポムプリン"
+      ],
+      "category": "news",
+      "importance": 55,
       "event": null,
       "product": null,
       "sources": [
@@ -322,182 +495,22 @@
       ]
     },
     {
-      "id": "5f74dea46b11499980651c0b",
-      "title": "ポムポムプリン30周年記念コラボウォッチが登場",
-      "summary": "ポムポムプリン30周年を記念したコラボウォッチが、オリジナルボックスとスリーブ付きで登場する。",
+      "id": "cluster-d11f4e528e09b280ce588de4",
+      "title": "『星のカービィ』めじるしアクセサリー全5種が登場",
+      "summary": "カービィやバンダナワドルディ、エフィリンなど全5種をラインナップした、ふわっふわ仕様の『星のカービィ』めじるしアクセサリーが紹介されている。",
       "topics": [
-        "ポムポムプリン"
+        "カービィ"
       ],
       "category": "news",
-      "importance": 4,
+      "importance": 55,
       "event": null,
       "product": null,
       "sources": [
         {
-          "id": "5f74dea46b11499980651c0b",
+          "id": "d11f4e528e09b280ce588de4",
           "displayName": "Google News RSS",
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE0wZ09jYTh5ak9JUDdpbHVDM1FlWll0OThHMnFOUGt5ekJqWTJjUkFGcGZxRXQ0NEZQQjNLNFhrWGxlbGtCaHJGVXRneVhXYmpqaGhNMHJHdw?oc=5",
-          "publishedAt": "2026-12-05T02:02:32Z"
-        }
-      ]
-    },
-    {
-      "id": "0b1b9b9591c5e831377c68bf",
-      "title": "上海の改札で「ピカチュウ！」と鳴るモンスターボール型交通カードが話題",
-      "summary": "上海で、改札を通過すると「ピカチュウ！」と音が鳴るモンスターボール型の交通カードが紹介されている。",
-      "topics": [
-        "ポケモン"
-      ],
-      "category": "news",
-      "importance": 4,
-      "event": null,
-      "product": null,
-      "sources": [
-        {
-          "id": "0b1b9b9591c5e831377c68bf",
-          "displayName": "Google News RSS",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5mVDF6aU4xaGxUSHllM2ZHdm5Jd2pfQ3NSYXRHb3lGMFo1TGRhVnExOHVUSnR5ZXFXMlVRSlV1TjAxQWVEX0dLY2xvTXFFN2V4VHc?oc=5",
-          "publishedAt": "2026-12-05T16:45:29Z"
-        }
-      ]
-    },
-    {
-      "id": "f719e1f6b57eedd4467a4648",
-      "title": "アニメ『パンどろぼう』第10話のあらすじ＆場面カットが公開",
-      "summary": "『パンどろぼう』第10話のあらすじと場面カットが公開された。",
-      "topics": [
-        "パンどろぼう"
-      ],
-      "category": "news",
-      "importance": 3,
-      "event": null,
-      "product": null,
-      "sources": [
-        {
-          "id": "f719e1f6b57eedd4467a4648",
-          "displayName": "Google News RSS",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE04YkFpYUFNSkhER0RyN3doTWFSWUwyTmNmS3Q2cC1uMmN1R0pGZUx1S1NiODFjT011MG1vbjVnVXhIeUV3OUtoWE41SURKVnc5OHo5WWJfRGpSTkpodVZPTkxlVzhFUVM1amRj?oc=5",
-          "publishedAt": "2026-12-03T12:10:00Z"
-        }
-      ]
-    },
-    {
-      "id": "8649bcfd64ea8832ff149d3d",
-      "title": "Amazonブラックフライデーで「ズイキマスコン」が15％オフ",
-      "summary": "Amazonブラックフライデーで、『電車でGO！』や『JR東日本トレインシミュレーター』のプレイにおすすめのズイキマスコンが15％オフの1.2万円で販売されている。",
-      "topics": [
-        "任天堂ゲーム"
-      ],
-      "category": "news",
-      "importance": 3,
-      "event": null,
-      "product": null,
-      "sources": [
-        {
-          "id": "8649bcfd64ea8832ff149d3d",
-          "displayName": "Google News RSS",
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1XOVpiTDlOLXVNaWpDX003VkVHYXFzTGRJeHBCUFpHSnAzQWx5MnRiejNwWUJNZ0FtQU8wYzlZUEJCVEtGMkJ2TWxsMWpCeTBMVXdFdFpiVQ?oc=5",
-          "publishedAt": "2026-12-05T10:49:00Z"
-        }
-      ]
-    },
-    {
-      "id": "f95b6c5caa3171e4a63b37cd",
-      "title": "「ポケモンとどこいく！？」2026年12月13日放送回の番組情報ページ公開",
-      "summary": "テレビ東京で2026年12月13日7時30分から放送される「ポケモンとどこいく！？」の番組情報ページが公開された。",
-      "topics": [
-        "ポケモン"
-      ],
-      "category": "news",
-      "importance": 2,
-      "event": null,
-      "product": null,
-      "sources": [
-        {
-          "id": "f95b6c5caa3171e4a63b37cd",
-          "displayName": "Google News RSS",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOY3dDeTRfbEdwRGlfZDdpa2xRaFdFLS1xRzhhQl9tV3hfSU14c3pnQW5OaTRMNUpDX0FrSzlCZ0o4cFRfMktpZFdTYTdtblNPekVMR3dRYzZNazhMcWg3NGF5QlFpWVlXX1Z3LThiTjJVZkdJbVlqTm1VNTRYcFpKVjdKeU9PalhiNG5qQlMxOA?oc=5",
-          "publishedAt": "2026-12-05T20:48:45Z"
-        }
-      ]
-    },
-    {
-      "id": "974a12e31942e2bfba42e78e",
-      "title": "【ポケモンチャンピオンズ】レジドラゴの育成論と対策",
-      "summary": "『ポケモンチャンピオンズ』におけるレジドラゴの育成論と対策をまとめた攻略記事が公開された。",
-      "topics": [
-        "ポケモン"
-      ],
-      "category": "news",
-      "importance": 2,
-      "event": null,
-      "product": null,
-      "sources": [
-        {
-          "id": "974a12e31942e2bfba42e78e",
-          "displayName": "Google News RSS",
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE03V0VVaDBfa1gtMTlvS1VuTFR3WkpFUWl3R0lGR0lYSE5mbF9ZNFF4RVl1VHFXZ3loOXlKcW5XeUFSLUZIQlNzOFN4NDlGOGdJcGpzUER6aw?oc=5",
-          "publishedAt": "2026-12-05T19:36:25Z"
-        }
-      ]
-    },
-    {
-      "id": "e6c8e8af55d380a052552a51",
-      "title": "【ポケモンチャンピオンズ】メガラティオスの育成論と対策",
-      "summary": "『ポケモンチャンピオンズ』におけるメガラティオスの育成論と対策をまとめた攻略記事が公開された。",
-      "topics": [
-        "ポケモン"
-      ],
-      "category": "news",
-      "importance": 2,
-      "event": null,
-      "product": null,
-      "sources": [
-        {
-          "id": "e6c8e8af55d380a052552a51",
-          "displayName": "Google News RSS",
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1OY3g3RWY0dDlxbmllUUhoT2RoTmhCRmhIU1QwcDg4MlEzakRSeVJGWkdoem9uSTlFb2FMNEh5QmNjb3lvQkh6V0pVTHdJNXZFaEhpMnBLSQ?oc=5",
-          "publishedAt": "2026-12-05T19:23:00Z"
-        }
-      ]
-    },
-    {
-      "id": "fa00380c832aa67dd334e057",
-      "title": "【ポケモンチャンピオンズ】レジロックの育成論と対策",
-      "summary": "『ポケモンチャンピオンズ』におけるレジロックの育成論と対策をまとめた攻略記事が公開された。",
-      "topics": [
-        "ポケモン"
-      ],
-      "category": "news",
-      "importance": 2,
-      "event": null,
-      "product": null,
-      "sources": [
-        {
-          "id": "fa00380c832aa67dd334e057",
-          "displayName": "Google News RSS",
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBtc0VFY3l0U1k5LTc4QVlDWUZ3ZHBIQlVSR3FrOGVhSklhbGtTelU0aW1YQWw3dmN3T1Z4ZXNTYng1THNtOENVRTc3V2NPdTFIY29tRm5EVQ?oc=5",
-          "publishedAt": "2026-12-05T16:37:31Z"
-        }
-      ]
-    },
-    {
-      "id": "0cc7e04cbd38784258944c5d",
-      "title": "『ドラクエビルダーズ2』に関する親子ゲーム日記",
-      "summary": "小学3年生の娘が『ドラゴンクエストビルダーズ2』の3周目に進んだことなどを綴ったゲーム日記が公開された。",
-      "topics": [
-        "任天堂ゲーム"
-      ],
-      "category": "news",
-      "importance": 1,
-      "event": null,
-      "product": null,
-      "sources": [
-        {
-          "id": "0cc7e04cbd38784258944c5d",
-          "displayName": "Google News RSS",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ySEExY0syYzhHWjB6djRBLWJMbm1hRUtGX1pzMUhqX3drdUoxSERWeWk1eXkxWURlX2ZRTld1dHo4bU5FRlJXM3R1eHp3NDhGYndZSERfWEE2dw?oc=5",
-          "publishedAt": "2026-12-05T01:50:00Z"
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA0VUkycEdza0ZSajhnRDh0QVNnc25LeWU5a0xzaXJXTnZxZUdNdmF5SThGc3lUbDVuYV9vX29tdG93LUVjdld5TTd3UU1JS1hmODZaZ3ZjcmUySVNlXzA3QXV1VjVwQ2FhRmc?oc=5",
+          "publishedAt": "2026-12-06T00:40:02Z"
         }
       ]
     }
